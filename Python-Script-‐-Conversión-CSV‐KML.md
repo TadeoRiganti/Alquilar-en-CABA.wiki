@@ -1,4 +1,4 @@
-# Script de conversión CSV-KML
+# Script para convertir tablas de datos (CSV) a capas de mapa (KML)
 [Este documento tambien esta disponible como Google Colab](https://colab.research.google.com/drive/17U_0_fzL3nmyBmwvWpa43g_m1NPeLcVQ?usp=sharing)
 
 ## Tabla de contenidos
