@@ -2,6 +2,8 @@
 
 Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
+[[TOC]]
+
 ## Accesos directos:
 
 ### Documentación tecnica
