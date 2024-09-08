@@ -11,7 +11,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 1. [Planilla de relevamiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-relevamiento)
 
 ### Guias de uso
-1. [Datos - Como procesar datasets de BA DATA](#)
+1. [Datos - Como procesar datasets de BA DATA](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Datos-%E2%80%90-Procesar-datasets-de-BA-DATA)
 
 ### Glosario
 * [CRS](#)
