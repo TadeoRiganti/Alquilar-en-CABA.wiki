@@ -46,6 +46,6 @@ es una herramienta en línea que te permite crear y editar hojas de cálculo de 
 ### Alternativas
 
 * **Proteger las celdas** con un cuadro de advertencia para evitar modificar algo por error (pero que permita su edicion intencional).
-* Implementar esta funcionalidad como un **modulo externo**. Más información en [Implementacion - Planilla de relevamiento](#).
+* Implementar esta funcionalidad como un **modulo externo**. Más información en [Implementacion - Planilla de relevamiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-relevamiento).
 
 
