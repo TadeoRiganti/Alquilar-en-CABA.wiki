@@ -19,16 +19,22 @@ De esta manera, el usuario **evita tener que cargar manualmente cada marcador** 
 
 ### Herramienta de analisis y seguimiento
 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png">
+
 Permite **centralizar** el relevamiento que haga el usuario y ofrece un metodo para tipificar cada publicacion de sistematica.
 Permite que el usuario pueda hacer un primer analisis y filtrado.
+
+### Transformacion de los datos en una capa de mapa
+
+Una vez ingresados todos los enlaces y completado la planilla, se genera automaticamente una nueva tabla de datos que al ser descargada en formato '.CSV' puede **cargar en el mapa interactivo**. Esto es util cuando el usuario tiene muchas publicaciones relevadas.
 
 ### Automatizar tareas
 
 Al guardar el enlace de la publicación, se utilizan funciones de extraccion de datos web para **rellenar automaticamente** los datos de la planilla.
 
-### Transformacion de los datos en una capa de mapa
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
 
-Una vez ingresados todos los enlaces y completado la planilla (independientemente del modo), se genera automaticamente una nueva tabla de datos, que al ser descargada en formato '.CSV' puede **cargar en el mapa interactivo**. Esto es util cuando el usuario tiene muchas publicaciones relevadas.
+
 
 ## Arquitectura
 
