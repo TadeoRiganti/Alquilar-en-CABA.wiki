@@ -1,11 +1,11 @@
 # Script de conversión CSV-KML
 
 ## Tabla de contenidos
-1. Sobre el metodo
-2. Resumen
-3. Estructura del código
-4. Uso
-5. Analisis del código
+1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#sobre-el-metodo)
+1. [Resumen](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#resumen)
+1. [Estructura del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#estructura-del-c%C3%B3digo)
+1. [Uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#uso)
+1. [Analisis del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#analisis-del-c%C3%B3digo)
 
 ## Sobre el metodo
 
