@@ -28,7 +28,7 @@ Permite que el usuario pueda hacer un primer analisis y filtrado.
 
 Una vez ingresados todos los enlaces y completado la planilla, se genera automaticamente una nueva tabla de datos que al ser descargada en formato '.CSV' puede **cargar en el mapa interactivo**. Esto es util cuando el usuario tiene muchas publicaciones relevadas.
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Infografias/infografia-relacion-planilla-mapa.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Infografias/infografia-relacion-tabla-mapa.png">
 
 
 ### Automatizar tareas
