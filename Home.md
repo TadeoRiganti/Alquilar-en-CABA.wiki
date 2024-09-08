@@ -2,7 +2,7 @@
 
 Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
-[[TOC]]
+[TOC]
 
 ## Accesos directos:
 
