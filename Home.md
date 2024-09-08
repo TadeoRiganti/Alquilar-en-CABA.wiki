@@ -27,8 +27,8 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 ### Sitios de interés
 
-* [Buenos Aires Data](#)
-* [Mapa interactivo de CABA](#)
-* [Mapa del delito](#)
-* [Devs Google](#)
+* [Buenos Aires Data](https://data.buenosaires.gob.ar/dataset/)
+* [Mapa interactivo de CABA](https://mapa.buenosaires.gob.ar/mapas/?lat=-34.605096&lng=-58.381176&zl=12&modo=transporte)
+* [Mapa del delito](https://mapa.seguridadciudad.gob.ar/)
+* [Devs Google](https://developers.google.com/?hl=es-419)
 
