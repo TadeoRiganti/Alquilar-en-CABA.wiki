@@ -19,11 +19,13 @@ De esta manera, el usuario **evita tener que cargar manualmente cada marcador** 
 
 ### Herramienta de analisis y seguimiento
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png">
-<br><br>
 Permite **centralizar** el relevamiento que haga el usuario y ofrece un metodo para tipificar cada publicacion de sistematica.
 Permite que el usuario pueda hacer un primer analisis y filtrado.
 <br><br>  
+
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png">
+<br><br>
+
 
 ### Transformacion de los datos en una capa de mapa
 
