@@ -5,8 +5,8 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 ## Accesos directos:
 
 ### Documentación tecnica
-1. [Python Script - Conversión CSV-KML](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
 1. [My Maps - Implementacion](#)
+1. [Python Script - Conversión CSV-KML](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
 1. [Sheets - Planilla relevamiento](#)
 
 ### Guias de uso
