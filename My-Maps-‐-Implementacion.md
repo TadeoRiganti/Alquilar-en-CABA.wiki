@@ -2,9 +2,9 @@
 
 ## Tabla de contenidos
 
-1. Sobre la herramienta
-1. Razones de uso
-1. Desafios tecnicos
+1. [Sobre la herramienta](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/My-Maps-%E2%80%90-Implementacion#sobre-la-herramienta)
+1. [Razones de uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/My-Maps-%E2%80%90-Implementacion#razones-de-uso)
+1. [Desafios tecnicos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/My-Maps-%E2%80%90-Implementacion#desafios-tecnicos)
 
 ## Sobre la herramienta
 
