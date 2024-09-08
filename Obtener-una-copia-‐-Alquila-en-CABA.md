@@ -10,16 +10,18 @@ En la siguiente guia vas a poder ver como se hace, paso a paso:
 ### Paso 1
 
 Entrar al enlace [Freebie - Alquilar en CABA](https://www.google.com/maps/d/edit?mid=12ba_yJNesIQtUHh1wH7Je6buvEyP66g&usp=sharing).
-
+<br><br>
 
 ### Paso 2
 
 Vas a notar una leyenda que dice "Este mapa fue creado por un usuario" y, si bien te va a dejar usar el mapa, no vas a poder editarlo.
+
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1.png">
 
 Hace click en el menu del archivo, el icono con 3 puntos verticales (tal como se lo ve en la imagen).
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1-zoom.png">
 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1-zoom.png">
+<br><br>
 ### Paso 3
 
 Va a salir un menú contextual. Elegi la opción que diga `Copiar mapa`.
@@ -28,7 +30,9 @@ Va a salir un menú contextual. Elegi la opción que diga `Copiar mapa`.
 ### Paso 4
 
 Inmediatamente va a aparecer una ventana en donde vas a poder cambiarle el nombre.
+
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso4.png">
+<br><br>
 
 ### Listo!
 
