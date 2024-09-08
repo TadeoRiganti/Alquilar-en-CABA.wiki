@@ -1,17 +1,34 @@
 # Como obtener una copia del mapa interactivo "Alquila en CABA"
 
-Consegui tu propia copia en pocos pasos!
+Consegui tu propia copia en 4 pasos!
+
 Lamentablemente Google My Maps no tiene la misma facilidad para compartir duplicados como se puede hacer en Google Sheets, pero tampoco es tan dificil.
-En la siguiente guia vas a poder ver que tan fácil es:
+En la siguiente guia vas a poder ver como se hace, paso a paso:
 
 ## Instrucciones
 
 ### Paso 1
 
+Entrar al enlace [Freebie - Alquilar en CABA](https://www.google.com/maps/d/edit?mid=12ba_yJNesIQtUHh1wH7Je6buvEyP66g&usp=sharing).
+
+
 ### Paso 2
+
+Vas a notar una leyenda que dice "Este mapa fue creado por un usuario" y, si bien te va a dejar usar el mapa, no vas a poder editarlo.
+
+[](#)
+
+Hace click en el menu del archivo, el icono con 3 puntos verticales (tal como se lo ve en la imagen).
+
 
 ### Paso 3
 
+Va a salir un menú contextual. Elegi la opción que diga `Copiar mapa`.
+[](#)
+
 ### Paso 4
 
-### Listo! 
+Inmediatamente va a aparecer una ventana en donde vas a poder cambiarle el nombre.
+Solamente queda aceptar el cuadro de dialogo y listo!
+
+[](#)
