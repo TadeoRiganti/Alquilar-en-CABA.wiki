@@ -72,8 +72,8 @@ Para responder a las consideraciones anteriormente mencionadas, basta con:
 Este ultimo aspecto no es tan sencillo de resolver, por lo que vamos a ampliar un poco más de informacion al respecto:
 
 Las funciones de web scrapping se actualizan por 2 razones:
-- **Al modificarse** cualquier celda que este vinculada.
-- Cada 1 hora si el documento tiene una **conexion a internet activa**.
+- **Al modificarse** cualquier celda que este vinculada 👍.
+- Cada 1 hora si el documento tiene una **conexion a internet activa** 👎.
 
 Es decir que la actualizacion automatica precisa tener *abierto* el documento. Si queremos evitar este comportamiento, es preciso **mantener cerrado** el documento.
 Por este motivo, se decidio implementar estas funciones en un documento aparte, que permaneceria cerrado **durante toda la experiencia de uso**. 
