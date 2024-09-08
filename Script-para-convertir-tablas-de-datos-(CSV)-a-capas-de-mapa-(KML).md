@@ -1,0 +1,183 @@
+# Script de conversión CSV-KML
+
+## Tabla de contenidos
+1. Sobre el metodo
+2. Resumen
+3. Estructura del código
+4. Uso
+5. Analisis del código
+
+## Sobre el metodo
+
+*   **Titulo:**
+*   **Descripción general:** Script de Python para convertir un documento formato .CSV que contiene datos geograficos con geometria WKT a un documento KML, para poder ser importado en Google Earth.
+*   **Autor:** [Shawn](https://gis.stackexchange.com/users/96775/shawn)
+*   **Fecha de creación:**  11/11/2022
+
+## Resumen
+
+### Objetivo
+
+Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CSV) a un formato visualizable en aplicaciones como Google Earth  o My Maps (KML), de manera tal que se pueda graficar los datos como capas de mapa.
+
+### Ejemplos de uso
+
+Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Google Earth.
+
+*   [Urbanismo](https://data.buenosaires.gob.ar/dataset/?groups=administracion-publica&tags=urbanismo): Comunas, Barrios, Campanas verdes, etc,
+*   [Movilidad](https://data.buenosaires.gob.ar/dataset/?groups=movilidad): Terminales y estaciones de Ferrocarril, Metrobus y Subte. Paradas de colectivo y taxi. Estaciones de ecobici, etc.
+*   [Cultura y turismo](https://data.buenosaires.gob.ar/dataset/?groups=cultura-y-turismo): Espacios culturales, zonas comerciales, locales gastronomicos, locales bailables, alojamientos turisticos, etc.
+*   [Salud](https://data.buenosaires.gob.ar/dataset/?groups=salud): Hospitales, Centros de vacunacion, etc.
+*   [Seguridad](https://data.buenosaires.gob.ar/dataset/?groups=seguridad): Comisarias, Estadisticas de delito; Robo y hurto; total y automotor, etc.
+
+## Estructura del código
+
+###  Descripción de modulos
+
+#### Función principal
+
+*   **Propósito:** Coordina la lectura del archivo CSV, la creación del GeoDataFrame y la exportación a KML.
+*   **Entradas:** Ruta al archivo CSV, ruta al archivo KML de salida.
+*   **Salidas:** No devuelve ningún valor, pero crea el archivo KML.
+*   **Lógica:** Llama a las funciones auxiliares para realizar cada paso del proceso.    
+
+#### Función para leer el archivo CSV:
+
+*   **Propósito:** Lee el archivo CSV y crea un DataFrame de Pandas.
+*   **Entradas:** Ruta al archivo CSV.
+*   **Salidas:** Un DataFrame de Pandas con los datos del CSV.
+*   **Lógica:** Utiliza la biblioteca Pandas para leer el archivo CSV.
+
+## Uso
+
+### Requisitos previos
+
+* **Sistema operativo:** Todos (Linux, Windows, Apple, MacOS, etc).
+* **Python:** Versión 3.7 o superior.
+* **Biblotecas:**
+  - **Fiona:** Utilizada para **manipular archivos de formato GIS**, como KML.
+  - **Pandas:** Sirve para **manipular y analizar datos en formato tabular**. Proporciona estructuras de datos eficientes y herramientas de análisis de datos.
+  - **Geopandas:** Extensión de pandas para **trabajar con datos geográficos**. Permite crear GeoDataFrames, realizar operaciones espaciales y trabajar con diferentes sistemas de referencia de coordenadas.
+  - **Shapely:** Sirve para realizar operaciones geométricas en Python. Permite crear y manipular objetos geométricos como puntos, líneas y polígonos.
+* **Entorno virtual:** Opcional; aunque es recomendado para evitar dependencias.
+
+### Instalación
+
+*La siguiente guia se puede realizar desde una terminal Bash o desde un editor de código especializado que soporte esta misma terminal.*
+
+
+#### **1. Actualizar Python**
+  0. Si no tenes Python instalado ...
+  2. Actualizar Python ...
+
+
+#### **2. Crear entorno virtual**\*
+  0. Si no esta instalado, ejecutar el comando `pip install virtualenv`.
+  1. Ejecuta el comando `-m venv X:\direccion\de\tu\proyecto`
+  2. Activar el entorno `.\venv\Scripts\activate`
+  3. Crear paquete de librerias, mediante el archivo `requirements.txt`\***, mediante el comando `pip freeze > requirements.txt`.
+
+
+#### **3. Instalación de dependencias**
+  1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
+
+
+#### **4. Activar / Desactivar entorno** <br>
+- Al terminar, desactivalo con el comando `deactivate`.
+- Cuando quieras reactivarlo, vuelve a la carpeta donde hayas creado el entorno virtual y realiza nuevamente el paso 2.2 `.\venv\Scripts\activate`.
+  
+
+#### **Notas:** <br>
+\*) Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
+\*\*) Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
+\*\*\*) El archivo `requirements.txt` permite que tus colegas puedan realizar el siguiente paso de manera automatica, usando el comando `pip install -r requirements.txt`
+
+
+### Ejecución
+
+**Agregar notas y si se puede imagenes**
+
+## Analisis del código
+
+### Script
+
+```
+import fiona
+import pandas as pd
+import geopandas as gpd
+from shapely import wkt
+
+# Enable KML support
+fiona.supported_drivers['KML'] = 'rw'
+
+df = pd.read_csv('./gp.csv')
+
+# convert wkt to geometries
+geoms = [wkt.loads(shape_text) for shape_text in df.geometry.tolist()]
+
+gdf = gpd.GeoDataFrame(df[['rtid_key']], geometry = gpd.GeoSeries(geoms, crs='EPSG:4326'))
+
+gdf.to_file('kmlfile.kml', driver='KML')
+```
+
+### Pasos
+
+#### **1) Importar biblotecas** de Python:
+```
+import fiona
+import pandas as pd
+import geopandas as gpd
+from shapely import wkt
+```
+• **Fiona**; Biblioteca para leer y escribir archivos de formato GIS, como KML.
+
+• **Pandas**; Biblioteca para manipulación y análisis de datos, especialmente en formato tabular.
+
+• **Geopandas**; Extensión de pandas para trabajar con datos geográficos.
+
+• **WKT** de **Shapely**;  Biblioteca para operaciones geométricas.
+
+<br>
+
+#### **2) Configuración del controlador KML**:
+```
+fiona.supported_drivers['KML'] = 'rw'
+```
+Se establece que fiona puede leer y
+escribir archivos KML.
+
+<br>
+
+#### **3) Lectura del archivo CSV**:
+```
+df = pd.read_csv('./gp.csv')
+```
+Se lee el archivo CSV "gp.csv" y se almacena en un DataFrame de pandas llamado `df`.
+
+<br>
+
+#### **4) Conversión de WKT a geometrías**:
+```
+geoms = [wkt.loads(shape_text) for shape_text in df.geometry.tolist()]
+```
+* Se itera sobre la columna "geometry" del DataFrame `df`, que contiene las cadenas WKT de los polígonos.
+* Para cada cadena WKT, se utiliza la función `wkt.loads()` de shapely para convertirla en un objeto geométrico.
+* La lista de objetos geométricos se almacena en la variable `geoms`.
+
+<br>
+
+#### **5) Creación de GeoDataFrame**:
+```
+gdf = gpd.GeoDataFrame(df[['rtid_key']], geometry = gpd.GeoSeries(geoms, crs='EPSG:4326'))
+```
+* Se crea un nuevo GeoDataFrame llamado `gdf` a partir de la columna "rtid_key" del DataFrame original `df`.
+* Se agrega una nueva columna llamada "geometry" al GeoDataFrame, que contiene la lista de objetos geométricos `geoms`.
+* Se establece el sistema de referencia de coordenadas (CRS) del GeoDataFrame como "EPSG:4326", que es el CRS estándar para datos geográficos en latitud y longitud.
+
+<br>
+
+#### **6) Exportación a KML**:
+```
+gdf.to_file('kmlfile.kml', driver='KML')
+```
+Se exporta el GeoDataFrame `gdf` a un archivo KML llamado "kmlfile.kml" utilizando el controlador KML configurado previamente.
