@@ -3,6 +3,9 @@
 Es una planilla que sirve para cargar todos los enlaces de las publicaciones que haya relevado el usuario y las procesa para generar una tabla de datos con formato .CSV que puede ser importada luego como una capa de mapa. 
 De esta manera, el usuario **evita tener que cargar manualmente cada marcador** en el mapa. 
 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/prev-planilla-relevamiento1.png">
+
+
 ## Tabla de contenidos
 
 1. [Objetivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#objetivo)
