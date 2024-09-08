@@ -64,17 +64,17 @@ Muchos sitios **no permiten este tipo de acciones**, por lo que su uso indebido 
 #### Solucion
 
 Para responder a las consideraciones anteriormente mencionadas, basta con:
-1. *Separar el documento* en dos partes. Como precisa ser conectado voluntariamente por el usuario, se reduce la cantidad de usuarios que utilizarian esta funcion accidentalmente.
-1. *Limitar la capacidad de carga* de la planilla (el numero maximo de filas).
-1. *Reducir la cantidad de "llamados"* que hagan estas funciones (usar multiples queries por funcion).
-1. Controlar la *frecuencia de actualizacion*.
+1. **Separar el documento** en dos partes. Como precisa ser conectado voluntariamente por el usuario, se reduce la cantidad de usuarios que utilizarian esta funcion accidentalmente.
+1. **Limitar la capacidad de carga** de la planilla (el numero maximo de filas).
+1. **Reducir la cantidad de "llamados"** que hagan estas funciones (usar multiples queries por funcion).
+1. Controlar la **frecuencia de actualizacion**.
 
 Este ultimo aspecto no es tan sencillo de resolver, por lo que vamos a ampliar un poco más de informacion al respecto:
 
 Las funciones de web scrapping se actualizan por 2 razones:
-- *Al modificarse* cualquier celda que este vinculada.
-- Cada 1 hora si el documento tiene una *conexion a internet activa*.
+- **Al modificarse** cualquier celda que este vinculada.
+- Cada 1 hora si el documento tiene una **conexion a internet activa**.
 
-Es decir que la actualizacion automatica precisa tener *abierto* el documento. Si queremos evitar este comportamiento, es preciso *mantener cerrado* el documento.
-Por este motivo, se decidio implementar estas funciones en un documento aparte, que permaneceria cerrado *durante toda la experiencia de uso*. 
-De esta manera, la funcion se actualiza *solo si el usuario agrega o edita un enlace* en la planilla. 
+Es decir que la actualizacion automatica precisa tener *abierto* el documento. Si queremos evitar este comportamiento, es preciso **mantener cerrado** el documento.
+Por este motivo, se decidio implementar estas funciones en un documento aparte, que permaneceria cerrado **durante toda la experiencia de uso**. 
+De esta manera, la funcion se actualiza **solo si el usuario agrega o edita un enlace** en la planilla. 
