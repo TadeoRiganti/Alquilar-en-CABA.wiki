@@ -5,9 +5,9 @@ De esta manera, el usuario **evita tener que cargar manualmente cada marcador** 
 
 ## Tabla de contenidos
 
-1. [Objetivo](#)
-1. [Funcionalidades](#)
-1. [Arquitectura](#)
+1. [Objetivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#objetivo)
+1. [Funcionalidades](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#funcionalidades)
+1. [Arquitectura](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#arquitectura)
 
 ## Objetivo
 
