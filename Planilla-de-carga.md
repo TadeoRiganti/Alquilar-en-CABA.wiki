@@ -64,9 +64,9 @@ Muchos sitios no permiten este tipo de acciones, por lo que su uso indebido pued
 #### Solucion
 
 Para responder a las consideraciones anteriormente mencionadas, basta con:
-1. 
+1. Separar el documento en dos partes. Como precisa ser conectado voluntariamente por el usuario, se reduce la cantidad de usuarios que utilizarian esta funcion accidentalmente.
 1. Limitar la capacidad de carga de la planilla (el numero maximo de filas).
-1. Reducir la cantidad de "llamados" que hagan estas funciones.
+1. Reducir la cantidad de "llamados" que hagan estas funciones (usar multiples queries por funcion).
 1. Controlar la frecuencia de actualizacion.
 
 Este ultimo aspecto no es tan sencillo de resolver, por lo que vamos a ampliar un poco más de informacion al respecto:
