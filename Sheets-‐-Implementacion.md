@@ -2,9 +2,9 @@
 
 ## Tabla de contenidos
 
-* [Sobre la herramienta](#)
-* [Razones de uso](#)
-* [Desafios tecnicos](#)
+* [Sobre la herramienta](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion#sobre-la-herramienta)
+* [Razones de uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion#razones-de-uso)
+* [Desafios tecnicos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion#desafios-tecnicos)
 
 ## Sobre la herramienta
 
