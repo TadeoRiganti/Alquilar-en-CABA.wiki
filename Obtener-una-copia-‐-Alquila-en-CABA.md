@@ -15,20 +15,23 @@ Entrar al enlace [Freebie - Alquilar en CABA](https://www.google.com/maps/d/edit
 ### Paso 2
 
 Vas a notar una leyenda que dice "Este mapa fue creado por un usuario" y, si bien te va a dejar usar el mapa, no vas a poder editarlo.
-
-[](#)
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1.png">
 
 Hace click en el menu del archivo, el icono con 3 puntos verticales (tal como se lo ve en la imagen).
-
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1-zoom.png">
 
 ### Paso 3
 
 Va a salir un menú contextual. Elegi la opción que diga `Copiar mapa`.
-[](#)
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso3.png">
 
 ### Paso 4
 
 Inmediatamente va a aparecer una ventana en donde vas a poder cambiarle el nombre.
-Solamente queda aceptar el cuadro de dialogo y listo!
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso4.png">
 
-[](#)
+### Listo!
+
+Una vez aceptado el cuadro de dialogo anterior, ya podés usar el mapa como quieras!
+
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso5.png">
