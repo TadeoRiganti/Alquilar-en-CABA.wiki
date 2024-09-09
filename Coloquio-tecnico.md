@@ -1,0 +1,1 @@
+# Glosario con terminos técnicos
