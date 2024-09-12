@@ -64,31 +64,60 @@ Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Goo
 
 ### Instalación
 
-*La siguiente guia se puede realizar desde una terminal Bash o desde un editor de código especializado que soporte esta misma terminal.*
+*La siguiente guia se realizar desde la terminal nativa de tu sistema operativo (en este caso, como estoy usando Windows lo hare desde la terminal de comandos 'CMD') o también desde un editor de código especializado (como 'Vscode') que emule terminales.*
 
+#### 0. Verificar que esta instalado Python:
+```
+python --version
+``` 
+<resultado>
 
-#### **1. Actualizar Python**
-  0. Si no tenes Python instalado ...
-  2. Actualizar Python ...
+#### 1. Crear el entorno
 
+1. Dirigirse a la carpeta donde este instalado el repositorio (si lo estas haciendo desde un editor de código, podes saltarte este paso):
+``` 
+cd 'C:\Users\Tu-usuario\repos\Alquilar-en-CABA'
+``` 
+<comando>
 
-#### **2. Crear entorno virtual**\*
-  0. Si no esta instalado, ejecutar el comando `pip install virtualenv`.
-  1. Ejecuta el siguiente comando 
-     ```
-     python -m venv script-csv-kml`
-     ```
-  2. Una vez creado, hay que activar el entorno. Para ello:
-     1. Mover el cursor a la carpeta Scripts que esta dentro del directorio `script-csv-kml`: 
-     ```
-     cd 'scripts-csv-kml\Scripts'
-     ```
-     1. Una vez pocisionados en esa carpeta, basta con ejecutar el siguiente codigo 
-     ```
-     .\venv\Scripts\activate
-     ```
-  3. Crear paquete de librerias, mediante el archivo `requirements.txt`\***, mediante el comando `pip freeze > requirements.txt`.
+2. Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
+``` 
+python -m venv 'script-csv-kml'
+```
+<comando>
 
+Vas a notar que tarda un cachito, es normal. Cuando aparezca una nueva linea, el proceso habra terminado.
+Este es el resultado:
+<resultado>
+
+#### 2. Activar el entorno 
+
+1. Dirigite al directorio `Scripts` dentro del nuevo entorno.
+``` 
+cd 'script-csv-kml\Scripts'
+```
+<comando>
+
+2. Luego simplemente ejecuta el comando `activate`.
+<comando>
+
+Podés ver que esta activado porque en la linea de comando aparece el nombre del entorno entre parentesis:
+<resultado> 
+
+El siguiente paso no es necesario (porque ya lo hice por vos), pero lo menciono por si el dia de mañana queres crear tu propio entorno:
+
+3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`. 
+Simplemente ejecuta el comando 
+```
+pip freeze > requirements.txt
+```
+<comando>
+
+Una vez ejecutado veras que ha aparecido el documento:
+<resultado>
+
+Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
+Eso lo haremos en el siguiente paso.
 
 #### **3. Instalación de dependencias**
   1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
