@@ -151,11 +151,6 @@ Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre de
 \*\*) Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
 \*\*\*) El archivo `requirements.txt` permite que tus colegas puedan realizar el siguiente paso de manera automatica, usando el comando `pip install -r requirements.txt`
 
-
-### Ejecución
-
-**Agregar notas y si se puede imagenes**
-
 ## Analisis del código
 
 ### Script
@@ -240,3 +235,9 @@ gdf = gpd.GeoDataFrame(df[['rtid_key']], geometry = gpd.GeoSeries(geoms, crs='EP
 gdf.to_file('kmlfile.kml', driver='KML')
 ```
 Se exporta el GeoDataFrame `gdf` a un archivo KML llamado "kmlfile.kml" utilizando el controlador KML configurado previamente.
+
+<br>
+
+### Ejecución
+
+**Agregar notas y si se puede imagenes**
