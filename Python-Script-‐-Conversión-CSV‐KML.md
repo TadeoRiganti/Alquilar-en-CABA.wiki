@@ -119,14 +119,16 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 3.0. Si existe en el repositorio el archivo `requirements.txt`, ejecutar el siguiente comando:
 ```
-
+pip install -r requirements.txt
 ```
 - agregar imagen comando
 
-Si existe, iniciara un proceso de instalacion. Espera a que termine.
+Si existe, tras unos instantes iniciara un proceso de instalacion. Espera a que termine.
 - agregar imagen resultado
 
 Si no hay errores, continua al paso 4.
+
+<br>
 
 Pero, en el caso de saliera un error al final (marcado en color rojo), significa que este archivo no existe.
 - agregar imagen resultado
