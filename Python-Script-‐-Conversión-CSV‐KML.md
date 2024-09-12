@@ -70,51 +70,51 @@ Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Goo
 ```
 python --version
 ``` 
-<resultado>
+- agregar imagen comando -
 
 #### 1. Crear el entorno
 
-1. Dirigirse a la carpeta donde este instalado el repositorio (si lo estas haciendo desde un editor de código, podes saltarte este paso):
+1.1. Dirigirse a la carpeta donde este instalado el repositorio (si lo estas haciendo desde un editor de código, podes saltarte este paso):
 ``` 
 cd 'C:\Users\Tu-usuario\repos\Alquilar-en-CABA'
 ``` 
-<comando>
+- agregar imagen comando -
 
-2. Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
+1.2. Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
 ``` 
 python -m venv 'script-csv-kml'
 ```
-<comando>
+- agregar imagen comando -
 
 Vas a notar que tarda un cachito, es normal. Cuando aparezca una nueva linea, el proceso habra terminado.
 Este es el resultado:
-<resultado>
+- agregar imagen resultado -
 
 #### 2. Activar el entorno 
 
-1. Dirigite al directorio `Scripts` dentro del nuevo entorno.
+2.1. Dirigite al directorio `Scripts` dentro del nuevo entorno.
 ``` 
 cd 'script-csv-kml\Scripts'
 ```
-<comando>
+- agregar imagen comando -
 
-2. Luego simplemente ejecuta el comando `activate`.
-<comando>
+2.2. Luego simplemente ejecuta el comando `activate`.
+- agregar imagen comando -
 
 Podés ver que esta activado porque en la linea de comando aparece el nombre del entorno entre parentesis:
-<resultado> 
+- agregar imagen resultado - 
 
 El siguiente paso no es necesario (porque ya lo hice por vos), pero lo menciono por si el dia de mañana queres crear tu propio entorno:
 
-3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`. 
+2.3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`. 
 Simplemente ejecuta el comando 
 ```
 pip freeze > requirements.txt
 ```
-<comando>
+- agregar imagen comando -
 
 Una vez ejecutado veras que ha aparecido el documento:
-<resultado>
+- agregar imagen resultado - 
 
 Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
 Eso lo haremos en el siguiente paso.
