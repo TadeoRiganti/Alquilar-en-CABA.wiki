@@ -74,7 +74,7 @@ python --version
 ``` 
 - agregar imagen comando
 
-<br>
+<hr>
 
 #### 1. Crear el entorno
 
@@ -94,7 +94,7 @@ Vas a notar que tarda un cachito, es normal. Cuando aparezca una nueva linea, el
 Este es el resultado:
 - agregar imagen resultado
 
-<br>
+<hr>
 
 #### 2. Activar el entorno 
 
@@ -128,7 +128,7 @@ Una vez ejecutado veras que ha aparecido el documento:
 Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
 Eso lo haremos en el siguiente paso.
 
-<br>
+<hr>
 
 #### **3. Instalación de dependencias**
 1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
@@ -137,7 +137,7 @@ Eso lo haremos en el siguiente paso.
 Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
 - agregar imagen resultado
 
-<br>
+<hr>
 
 #### **4. Desactivar entorno** <br>
 Una vez termine de descargar, desactiva el entorno escribiendo el comando `deactivate`.
@@ -146,7 +146,7 @@ Una vez termine de descargar, desactiva el entorno escribiendo el comando `deact
 Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre del entorno entre parentesis:
 - agregar imagen resultado
   
-<br>
+<hr>
 
 #### **Notas:** <br>
 \*) Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
