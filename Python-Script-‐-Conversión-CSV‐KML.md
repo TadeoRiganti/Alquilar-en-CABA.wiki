@@ -2,11 +2,11 @@
 [Este documento tambien esta disponible como Google Colab](https://colab.research.google.com/drive/17U_0_fzL3nmyBmwvWpa43g_m1NPeLcVQ?usp=sharing)
 
 ## Tabla de contenidos
-1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#sobre-el-metodo)
-1. [Resumen](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#resumen)
-1. [Estructura del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#estructura-del-c%C3%B3digo)
-1. [Uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#uso)
-1. [Analisis del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Script-para-convertir-tablas-de-datos-(CSV)-a-capas-de-mapa-(KML)#analisis-del-c%C3%B3digo)
+1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-‐-Conversión-CSV‐KML#sobre-el-metodo)
+1. [Resumen](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-‐-Conversión-CSV‐KML##resumen)
+1. [Estructura del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-‐-Conversión-CSV‐KML#estructura-del-c%C3%B3digo)
+1. [Uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-‐-Conversión-CSV‐KML#uso)
+1. [Analisis del código](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-‐-Conversión-CSV‐KML#analisis-del-c%C3%B3digo)
 
 ## Sobre el metodo
 
