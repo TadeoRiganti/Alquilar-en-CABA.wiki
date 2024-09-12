@@ -74,8 +74,19 @@ Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Goo
 
 #### **2. Crear entorno virtual**\*
   0. Si no esta instalado, ejecutar el comando `pip install virtualenv`.
-  1. Ejecuta el comando `-m venv X:\direccion\de\tu\proyecto`
-  2. Activar el entorno `.\venv\Scripts\activate`
+  1. Ejecuta el siguiente comando 
+     ```
+     python -m venv script-csv-kml`
+     ```
+  2. Una vez creado, hay que activar el entorno. Para ello:
+     1. Mover el cursor a la carpeta Scripts que esta dentro del directorio `script-csv-kml`: 
+     ```
+     cd 'scripts-csv-kml\Scripts'
+     ```
+     1. Una vez pocisionados en esa carpeta, basta con ejecutar el siguiente codigo 
+     ```
+     .\venv\Scripts\activate
+     ```
   3. Crear paquete de librerias, mediante el archivo `requirements.txt`\***, mediante el comando `pip freeze > requirements.txt`.
 
 
