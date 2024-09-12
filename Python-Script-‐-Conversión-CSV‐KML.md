@@ -70,7 +70,9 @@ Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Goo
 ```
 python --version
 ``` 
-- agregar imagen comando -
+- agregar imagen comando
+
+<br>
 
 #### 1. Crear el entorno
 
@@ -78,17 +80,19 @@ python --version
 ``` 
 cd 'C:\Users\Tu-usuario\repos\Alquilar-en-CABA'
 ``` 
-- agregar imagen comando -
+- agregar imagen comando
 
 1.2. Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
 ``` 
 python -m venv 'script-csv-kml'
 ```
-- agregar imagen comando -
+- agregar imagen comando
 
 Vas a notar que tarda un cachito, es normal. Cuando aparezca una nueva linea, el proceso habra terminado.
 Este es el resultado:
-- agregar imagen resultado -
+- agregar imagen resultado
+
+<br>
 
 #### 2. Activar el entorno 
 
@@ -96,13 +100,16 @@ Este es el resultado:
 ``` 
 cd 'script-csv-kml\Scripts'
 ```
-- agregar imagen comando -
+- agregar imagen comando
 
 2.2. Luego simplemente ejecuta el comando `activate`.
-- agregar imagen comando -
+- agregar imagen comando
 
 Podés ver que esta activado porque en la linea de comando aparece el nombre del entorno entre parentesis:
-- agregar imagen resultado - 
+
+- agregar imagen resultado 
+
+*Todas las librerias que se instalen mientras el entorno este activado, se almacenaran en este directorio.*
 
 El siguiente paso no es necesario (porque ya lo hice por vos), pero lo menciono por si el dia de mañana queres crear tu propio entorno:
 
@@ -111,22 +118,26 @@ Simplemente ejecuta el comando
 ```
 pip freeze > requirements.txt
 ```
-- agregar imagen comando -
+- agregar imagen comando 
 
 Una vez ejecutado veras que ha aparecido el documento:
-- agregar imagen resultado - 
+- agregar imagen resultado  
 
 Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
 Eso lo haremos en el siguiente paso.
 
+<br>
+
 #### **3. Instalación de dependencias**
   1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
 
+<br>
 
 #### **4. Activar / Desactivar entorno** <br>
 - Al terminar, desactivalo con el comando `deactivate`.
 - Cuando quieras reactivarlo, vuelve a la carpeta donde hayas creado el entorno virtual y realiza nuevamente el paso 2.2 `.\venv\Scripts\activate`.
   
+<br>
 
 #### **Notas:** <br>
 \*) Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
