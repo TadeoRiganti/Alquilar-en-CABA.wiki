@@ -113,7 +113,7 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 El siguiente paso no es necesario (porque ya lo hice por vos), pero lo menciono por si el dia de mañana queres crear tu propio entorno:
 
-2.3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`. 
+2.3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
 Simplemente ejecuta el comando 
 ```
 pip freeze > requirements.txt
@@ -151,6 +151,7 @@ Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre de
 \*\*) Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
 \*\*\*) El archivo `requirements.txt` permite que tus colegas puedan realizar el siguiente paso de manera automatica, usando el comando `pip install -r requirements.txt`
 
+<br>
 
 ### Ejecución
 
@@ -242,5 +243,3 @@ gdf = gpd.GeoDataFrame(df[['rtid_key']], geometry = gpd.GeoSeries(geoms, crs='EP
 gdf.to_file('kmlfile.kml', driver='KML')
 ```
 Se exporta el GeoDataFrame `gdf` a un archivo KML llamado "kmlfile.kml" utilizando el controlador KML configurado previamente.
-
-<br>
