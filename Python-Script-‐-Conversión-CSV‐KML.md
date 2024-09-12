@@ -113,9 +113,33 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 *Todas las librerias que se instalen mientras el entorno este activado, se almacenaran en este directorio.*
 
-El siguiente paso no es necesario (porque ya lo hice por vos), pero lo menciono por si el dia de mañana queres crear tu propio entorno:
+<hr>
 
-2.3. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
+#### **3. Instalación de dependencias**
+
+3.0. Si existe en el repositorio el archivo `requirements.txt`, ejecutar el siguiente comando:
+```
+
+```
+- agregar imagen comando
+
+Si existe, iniciara un proceso de instalacion. Espera a que termine.
+- agregar imagen resultado
+
+Si no hay errores, continua al paso 4.
+
+Pero, en el caso de saliera un error al final (marcado en color rojo), significa que este archivo no existe.
+- agregar imagen resultado
+
+De ser ese el caso continua con los pasos siguientes pasos:
+
+3.1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
+- agregar imagen comando
+
+Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
+- agregar imagen resultado
+
+3.2. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
 Simplemente ejecuta el comando 
 ```
 pip freeze > requirements.txt
@@ -127,15 +151,6 @@ Una vez ejecutado veras que ha aparecido el documento:
 
 Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
 Eso lo haremos en el siguiente paso.
-
-<hr>
-
-#### **3. Instalación de dependencias**
-1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
-- agregar imagen comando
-
-Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
-- agregar imagen resultado
 
 <hr>
 
