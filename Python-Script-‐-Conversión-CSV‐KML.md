@@ -62,6 +62,8 @@ Convertir tablas de datos en **capas de mapa** para la aplicación My Maps o Goo
   - **Shapely:** Sirve para realizar operaciones geométricas en Python. Permite crear y manipular objetos geométricos como puntos, líneas y polígonos.
 * **Entorno virtual:** Opcional; aunque es recomendado para evitar dependencias.
 
+<br>
+
 ### Instalación
 
 *La siguiente guia se realizar desde la terminal nativa de tu sistema operativo (en este caso, como estoy usando Windows lo hare desde la terminal de comandos 'CMD') o también desde un editor de código especializado (como 'Vscode') que emule terminales.*
