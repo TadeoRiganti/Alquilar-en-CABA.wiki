@@ -131,13 +131,16 @@ Eso lo haremos en el siguiente paso.
 #### **3. Instalación de dependencias**
 1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
 - agregar imagen comando
+
 Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
 - agregar imagen resultado
+
 <br>
 
 #### **4. Desactivar entorno** <br>
 Una vez termine de descargar, desactiva el entorno escribiendo el comando `deactivate`.
 - agregar imagen comando
+
 Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre del entorno entre parentesis:
 - agregar imagen resultado
   
