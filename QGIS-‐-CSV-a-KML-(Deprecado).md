@@ -82,7 +82,7 @@ Abrir el administrador de fuentes de datos.
 
 Al cerrarse la anterior ventana, se creara una nueva capa en el proyecto.
 
-1. Abre el menú contextual (botón derecho del mouse) y ve a la opcion `exportar como > sdss > Guardar como ...` 
+1. Abre el menú contextual (botón derecho del mouse) y ve a la opcion `exportar > Guardar objetos como ...` 
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
 
@@ -90,15 +90,8 @@ Al cerrarse la anterior ventana, se creara una nueva capa en el proyecto.
 
 ### Paso 5
 
-...
-
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_6-min.png">
-
-<br><hr>
-
-### Paso 6
-
-...
+1. Elije el formato `Keyhole Markup Languague [KML]`
+2. Selecciona una ubicacion y el nombre para la capa de mapa.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_7-min.png">
 
