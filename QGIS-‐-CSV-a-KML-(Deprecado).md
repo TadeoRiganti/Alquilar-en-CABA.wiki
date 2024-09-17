@@ -31,19 +31,17 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ## Requerimientos
 
-1. Instalar QGIS.
-
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-version.png">
-
-<br>
-
-*Funciona en cualquier versión.*
-
-2. Descargar un dataset para convertir. En esta guia estaremos utilizando la tabla de datos ['hurto_automotor_2023.csv'](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/datasets/seguridad/hurto_automotor_2023.csv).
+1. QGIS Software.
+2. Tabla de datos.
 
 ### 1) QGIS
 
+1. Descargar instalador de la pagina oficial.
+2. Seguir los pasos de instalación.
+
 ### 2) Materiales
+
+1. Descargar un dataset para convertir. En esta guia estaremos utilizando la tabla de datos 'hurto_automotor_2023'. Podés descargarla desde ['aqui'](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/datasets/seguridad/hurto_automotor_2023.csv).
 
 ## Instrucciones
 
