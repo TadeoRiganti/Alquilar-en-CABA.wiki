@@ -24,7 +24,7 @@ Vas a notar que tarda unos momentos, es normal. Cuando aparezca una nueva linea 
 Este es el resultado:
 - agregar imagen resultado
 
-<hr>
+<br>
 
 ### 2. Activar el entorno 
 
@@ -45,7 +45,7 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 *Todas las librerias que se instalen mientras el entorno este activado, se almacenaran en este directorio.*
 
-<hr>
+<br>
 
 ### **3. Instalación de dependencias**
 
@@ -86,7 +86,7 @@ Una vez ejecutado veras que ha aparecido el documento:
 Si lo abres ahora, veras que esta en blanco; todavia no hemos instalado nada.
 Eso lo haremos en el siguiente paso.
 
-<hr>
+<br>
 
 ### **4. Desactivar entorno** <br>
 Una vez termine de descargar, desactiva el entorno escribiendo el comando `deactivate`.
@@ -95,7 +95,7 @@ Una vez termine de descargar, desactiva el entorno escribiendo el comando `deact
 Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre del entorno entre parentesis:
 - agregar imagen resultado
   
-<hr>
+<br>
 
 ### **Notas:** <br>
 \*) Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
