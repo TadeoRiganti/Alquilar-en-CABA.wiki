@@ -33,7 +33,7 @@ Este es el resultado:
 
 Siempre que querramos usar el script, debemos activar el entorno. Una vez activado, el script se ejecutara utilizando solo las dependencias que se hayan o quieran instalar.  
 
-#### 2.1. 
+#### 2.1. Pocisionarse en Scripts
 
 Para ello, dirigite al directorio `Scripts` dentro del nuevo entorno.
 ``` 
@@ -41,7 +41,7 @@ cd 'script-csv-kml\Scripts'
 ```
 - agregar imagen comando
 
-#### 2.2.
+#### 2.2. Ejecutar comando
 
 Luego simplemente ejecuta el comando `activate`.
 
@@ -57,7 +57,7 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 ### **3. Instalación de dependencias**
 
-#### 3.0. 
+#### 3.0. Instalar requerimientos
 
 Si existe en el repositorio el archivo `requirements.txt`, ejecutar el siguiente comando:
 
@@ -78,7 +78,7 @@ Pero, en el caso de saliera un error al final (marcado en color rojo), significa
 
 De ser ese el caso continua con los pasos siguientes pasos:
 
-#### 3.1. 
+#### 3.1. Instalar modulos
 
 Ejecutar el comando `pip install pandas geopandas fiona shapely`
 
@@ -87,7 +87,7 @@ Ejecutar el comando `pip install pandas geopandas fiona shapely`
 Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
 - agregar imagen resultado
 
-#### 3.2. 
+#### 3.2. Guardar requerimientos
 
 Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
 Simplemente ejecuta el comando 
