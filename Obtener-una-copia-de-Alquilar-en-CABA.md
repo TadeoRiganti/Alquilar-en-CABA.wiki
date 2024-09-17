@@ -1,7 +1,6 @@
 # Consegui tu propia copia en 4 pasos!
 
-Lamentablemente Google My Maps no tiene la misma facilidad para compartir duplicados como se puede hacer en Google Sheets, pero tampoco es tan dificil.
-En la siguiente guia vas a poder ver como se hace, paso a paso:
+Aunque Google My Maps no permite crear copias desde un enlace, el proceso es bastante sencillo.
 
 ## Instrucciones
 
