@@ -55,7 +55,9 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 1. ...
 2. ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_2-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_2-min.png">
+
+<br>
 
 ### Paso 3
 
