@@ -1,5 +1,5 @@
 Este es un metodo valido y muy sencillo para trabajar, simplemente no sirve para este proyecto en particular porque el software QGIS no reconoce colecciones de poligonos*, lo que provoca que se pierdan datos en el proceso (en este caso, el barrio Retiro).
-Se puede resolver como gisdude en este articulo, pero el objetivo en este proyecto es encontrar un metodo fácil y sencillo de seguir.
+Se puede resolver como gisdude en este [articulo](https://gis.stackexchange.com/questions/238354/qgis-does-not-show-the-geometry-collection-polygons-from-json-file), pero el objetivo en este proyecto es encontrar un metodo fácil y sencillo de seguir.
 
 ## TOC
 1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Convertir-CSV-a-KML-(QGIS)#sobre-el-metodo)
@@ -97,8 +97,42 @@ Al cerrarse la anterior ventana, se creara una nueva capa en el proyecto.
 
 ## Resultado
 
+Como se puede observar, falta el barrio **Recoleta**.
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-conversion-resultado-min.png">
 
 ### Conclusiones
 
+Esta perdida de datos ocurre porque, como dijimos al principio, el software QGIS no es puede procesar colecciones de geometrias en una misma celda ([fuente](https://gis.stackexchange.com/questions/238354/qgis-does-not-show-the-geometry-collection-polygons-from-json-file)).
+
+En la siguiente imagen pueden ver, en la ventana del paso 3, que falta la fila correspondiente a Recoleta. A la derecha, pueden ver el como en la fila de este barrio, el geodato es diferente a los demas:
+ 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Comparacion-min.png">
+
+### Preguntas frecuentes
+
+#### ¿Se puede resolver?
+
+Si. De hecho el usuario gisdude responde con una [solución](https://gis.stackexchange.com/a/238357) que no se explora en esta guia. El script que propone es el siguiente:
+
+```
+with open(json_file, 'r') as data_file:
+    data = json.load(data_file)
+    for feature in data['features']:
+        for geometry in feature['geometry']['geometries']:
+            if geometry['type'] == "Polygon":
+                polygon = geometry['coordinates']
+```
+
+#### ¿Porque esta deprecado?
+
+Porque no cumple con los [objetivos 2 y 3](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado)#objetivos) que se persiguen en este proyecto.
+La idea es que la tecnica a utilizar sea lo mas sencilla posible, asi sea que requiera conocimientos de programación o no.
+
+#### ¿Por que lo documentaste?
+
+Porque quitando las preferencias de este proyecto, es una tecnica completamente valida y que sigue siendo vigente al dia de la fecha. 
+
+Ventajas:
+- No code (No hace falta saber programar).
+- Es gratuito y open source. 
+- Permite exportar multitud de formatos.
