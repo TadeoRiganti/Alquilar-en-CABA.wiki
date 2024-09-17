@@ -33,13 +33,18 @@ Este es el resultado:
 
 Siempre que querramos usar el script, debemos activar el entorno. Una vez activado, el script se ejecutara utilizando solo las dependencias que se hayan o quieran instalar.  
 
-#### 2.1. Para ello, dirigite al directorio `Scripts` dentro del nuevo entorno.
+#### 2.1. 
+
+Para ello, dirigite al directorio `Scripts` dentro del nuevo entorno.
 ``` 
 cd 'script-csv-kml\Scripts'
 ```
 - agregar imagen comando
 
-#### 2.2. Luego simplemente ejecuta el comando `activate`.
+#### 2.2.
+
+Luego simplemente ejecuta el comando `activate`.
+
 - agregar imagen comando
 
 Podés ver que esta activado porque en la linea de comando aparece el nombre del entorno entre parentesis:
@@ -52,7 +57,10 @@ Podés ver que esta activado porque en la linea de comando aparece el nombre del
 
 ### **3. Instalación de dependencias**
 
-#### 3.0. Si existe en el repositorio el archivo `requirements.txt`, ejecutar el siguiente comando:
+#### 3.0. 
+
+Si existe en el repositorio el archivo `requirements.txt`, ejecutar el siguiente comando:
+
 ```
 pip install -r requirements.txt
 ```
@@ -70,14 +78,20 @@ Pero, en el caso de saliera un error al final (marcado en color rojo), significa
 
 De ser ese el caso continua con los pasos siguientes pasos:
 
-#### 3.1. Ejecutar el comando `pip install pandas geopandas fiona shapely`
+#### 3.1. 
+
+Ejecutar el comando `pip install pandas geopandas fiona shapely`
+
 - agregar imagen comando
 
 Unos instantes despues comenzara a descargar todas las librerias. Esperar a que termine:
 - agregar imagen resultado
 
-#### 3.2. Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
+#### 3.2. 
+
+Crear un documento que especifique las librerias requeridas del proyecto; el famoso `requirements.txt`\*\*\*. 
 Simplemente ejecuta el comando 
+
 ```
 pip freeze > requirements.txt
 ```
