@@ -95,6 +95,10 @@ Al cerrarse la anterior ventana, se creara una nueva capa en el proyecto.
 
 <br><hr>
 
-## Conclusiones
+## Resultado
 
-### resultado 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-conversion-resultado-min.png">
+
+### Conclusiones
+
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Comparacion-min.png">
