@@ -46,9 +46,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_1-min.png">
 
-...
-
----
+<br>
 
 ### Paso 2
 
@@ -66,13 +64,13 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 3. ...
 4. ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_3-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_3-min.png">
 
 ### Paso 4
 
 ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
 
 <br> 
 
@@ -80,7 +78,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
 
 <br> 
 
@@ -88,7 +86,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_6-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_6-min.png">
 
 <br> 
 
@@ -96,4 +94,4 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ...
 
-<img align="left" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_7-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_7-min.png">
