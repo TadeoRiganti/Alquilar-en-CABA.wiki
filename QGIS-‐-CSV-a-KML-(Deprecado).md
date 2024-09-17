@@ -11,8 +11,49 @@ Se puede resolver como gisdude en este articulo, pero el objetivo en este proyec
 
 ## Sobre el metodo
 
-* Titulo: Guía para convertir datasets (.CSV) a capas de mapa (.KML) usando el software QGIS
-* Descripción general:
-* Fuentes:
+* **Titulo:** Guía para convertir datasets (.CSV) a capas de mapa (.KML) usando el software QGIS
+* **Descripción general:**
+* **Fuentes:**
    - [Importing spreadsheets or CSV files](https://web.archive.org/web/20190102120501/http://www.qgistutorials.com/en/docs/importing_spreadsheets_csv.html) by Ujaval Gandhi
    - [Solution #1](https://www.youtube.com/watch?v=qthItOmOmQw) by Roel Van de Paar
+
+## Resumen
+
+### Objetivos
+
+...
+
+### Descripcion
+
+...
+
+## Requerimientos
+
+1. Instalar QGIS.
+2. Descargar un dataset para convertir. 
+
+### 1) ...
+
+### 2) ...
+
+## Instrucciones
+
+### Paso 1
+
+...
+
+### Paso 2
+
+1. ...
+2. ...
+
+### Paso 3
+
+1. ...
+2. ...
+3. ...
+4. ...
+
+### Paso 4
+
+...
