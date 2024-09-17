@@ -1,6 +1,6 @@
-# Convertir CSV a KML (QGIS - Deprecado*)
+# Convertir Datasets a Capas de mapa mediante QGIS (Deprecado*)
 
-Este es un metodo valido y muy sencillo para trabajar, simplemente no sirve para este proyecto en particular porque el software QGIS no reconoce colecciones de poligonos, lo que provoca que se pierdan datos en el proceso (en este caso, el barrio Retiro).
+Este es un metodo valido y muy sencillo para trabajar, simplemente no sirve para este proyecto en particular porque el software QGIS no reconoce colecciones de poligonos*, lo que provoca que se pierdan datos en el proceso (en este caso, el barrio Retiro).
 Se puede resolver como gisdude en este articulo, pero el objetivo en este proyecto es encontrar un metodo fácil y sencillo de seguir.
 
 ## TOC
