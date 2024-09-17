@@ -47,7 +47,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ### Paso 1
 
-...
+Abrir el administrador de fuentes de datos.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_1-min.png">
 
@@ -55,8 +55,8 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ### Paso 2
 
-1. ...
-2. ...
+1. En menú lateral, elegir la opcion `Texto delimitado`
+2. Buscar y seleccionar el archivo que corresponda.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_2-min.png">
 
