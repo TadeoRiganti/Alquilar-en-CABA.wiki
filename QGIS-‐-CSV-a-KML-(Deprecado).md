@@ -69,9 +69,10 @@ Abrir el administrador de fuentes de datos.
 ### Paso 3
 
 1. En la seccion `Formato de archivo`, seleccionar la opción `csv`.
-2. En la sección `Definición de Geometría`, seleccionar la opcion `Texto Bien Conocido (WKT)`
+2. En la sección `Definición de Geometría`, seleccionar la opcion `Texto Bien Conocido (WKT)`.
 3. En la misma sección, en `Campo de Gemotría` seleccionar la columna donde se encuentre este dato (en este caso es `wkt`) y seleccionar el tipo de geometría como `Polígono`. 
-4. En `SRC de la geometría`, elegir la opción `Default CRS`
+4. En `SRC de la geometría`, elegir la opción `Default CRS`.
+5. Aceptar el cuadro de dialogo apretando en el botón `Añadir`.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
 
@@ -79,7 +80,9 @@ Abrir el administrador de fuentes de datos.
 
 ### Paso 4
 
-...
+Al cerrarse la anterior ventana, se creara una nueva capa en el proyecto.
+
+1. Abre el menú contextual (botón derecho del mouse) y ve a la opcion `exportar como > sdss > Guardar como ...` 
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
 
