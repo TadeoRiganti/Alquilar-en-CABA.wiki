@@ -39,7 +39,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 *Funciona en cualquier versión.*
 
-2. Descargar un dataset para convertir. En esta guia estaremos utilizando la tabla de datos '[hurto_automotor_2023.csv](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/datasets/seguridad/hurto_automotor_2023.csv)'.
+2. Descargar un dataset para convertir. En esta guia estaremos utilizando la tabla de datos ['hurto_automotor_2023.csv'](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/datasets/seguridad/hurto_automotor_2023.csv).
 
 ### 1) QGIS
 
