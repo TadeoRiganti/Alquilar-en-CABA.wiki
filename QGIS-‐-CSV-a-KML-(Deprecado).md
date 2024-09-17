@@ -5,9 +5,9 @@ Se puede resolver como gisdude en este articulo, pero el objetivo en este proyec
 
 ## TOC
 1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Convertir-CSV-a-KML-(QGIS)#sobre-el-metodo)
-2. Resumen
-3. Requerimientos
-4. Instrucciones
+2. [Resumen](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado)#resumen)
+3. [Requerimientos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado)#requerimientos)
+4. [Instrucciones](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado)#instrucciones)
 
 ## Sobre el metodo
 
