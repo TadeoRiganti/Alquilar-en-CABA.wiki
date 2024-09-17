@@ -1,5 +1,8 @@
 # Guía para trabajar con un entorno virtual (en Windows)
 
+Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
+Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
+
 ## Instrucciones
 
 ### 1. Crear el entorno
@@ -98,6 +101,4 @@ Notaras que esta desactivado porque en la nueva linea ya no aparece el nombre de
 <br>
 
 ### **Notas:** <br>
-\*) Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
-\*\*) Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
 \*\*\*) El archivo `requirements.txt` permite que tus colegas puedan realizar el siguiente paso de manera automatica, usando el comando `pip install -r requirements.txt`
