@@ -19,13 +19,15 @@ Se puede resolver como gisdude en este articulo, pero el objetivo en este proyec
 
 ## Resumen
 
-### Objetivos
-
-...
-
 ### Descripcion
 
-...
+Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CSV) a un formato visualizable en aplicaciones como Google Earth o My Maps (KML), de manera tal que se pueda graficar los datos como capas de mapa.
+
+### Objetivos
+
+1. Transformar los datos de la tabla al formato KML
+2. Sin perdida de datos
+3. Autocontenido; que no sea necesario complementarlo con otras tecnicas.
 
 ## Requerimientos
 
