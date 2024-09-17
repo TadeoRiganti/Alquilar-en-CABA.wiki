@@ -32,9 +32,9 @@ Se puede resolver como gisdude en este articulo, pero el objetivo en este proyec
 1. Instalar QGIS.
 2. Descargar un dataset para convertir. 
 
-### 1) ...
+### 1) QGIS
 
-### 2) ...
+### 2) Materiales
 
 ## Instrucciones
 
