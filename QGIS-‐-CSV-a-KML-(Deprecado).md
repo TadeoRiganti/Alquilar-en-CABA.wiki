@@ -51,10 +51,6 @@ Abrir el administrador de fuentes de datos.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_1-min.png">
 
-<br>
-
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_2-min.png">
-
 <br> <hr>
 
 ### Paso 2
@@ -62,7 +58,11 @@ Abrir el administrador de fuentes de datos.
 1. En menú lateral, elegir la opcion `Texto delimitado`
 2. Buscar y seleccionar el archivo que corresponda.
 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_2-min.png">
 
+<br>
+
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_3-min.png">
 
 <br><hr>
 
@@ -73,7 +73,9 @@ Abrir el administrador de fuentes de datos.
 3. ...
 4. ...
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_3-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
+
+<br> <hr>
 
 ### Paso 4
 
