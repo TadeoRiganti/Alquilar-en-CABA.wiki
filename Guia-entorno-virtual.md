@@ -4,13 +4,17 @@
 
 ### 1. Crear el entorno
 
-#### 1.1. Dirigirse a la carpeta donde querés crear el entorno virtual. En esta guia, lo crearemos en la carpeta donde hayamos clonado el repositorio:
+#### 1.1. Pocisionar el directorio
+
+Dirigirse a la carpeta donde querés crear el entorno virtual. En esta guia, lo crearemos en la carpeta donde hayamos clonado el repositorio:
 ``` 
 cd 'C:\Users\Tu-usuario\repos\Alquilar-en-CABA'
 ``` 
 - agregar imagen comando
 
-#### 1.2. Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
+#### 1.2. Crear el entorno virtual
+
+Ejecutar el comando `python -m venv` seguido con el nombre que quieras darle al entorno virtual. 
 ``` 
 python -m venv 'script-csv-kml'
 ```
