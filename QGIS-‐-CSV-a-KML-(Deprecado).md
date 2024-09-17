@@ -81,7 +81,7 @@ Abrir el administrador de fuentes de datos.
 
 ...
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
 
 <br><hr> 
 
@@ -89,19 +89,11 @@ Abrir el administrador de fuentes de datos.
 
 ...
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_5-min.png">
-
-<br><hr>
-
-### Paso 6
-
-...
-
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_6-min.png">
 
 <br><hr>
 
-### Paso 7
+### Paso 6
 
 ...
 
