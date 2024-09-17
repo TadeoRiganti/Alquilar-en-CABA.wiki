@@ -4,7 +4,7 @@
 
 ### 1. Crear el entorno
 
-#### 1.1. Dirigirse a la carpeta donde este instalado el repositorio (si lo estas haciendo desde un editor de código, podes saltarte este paso):
+#### 1.1. Dirigirse a la carpeta donde querés crear el entorno virtual. En esta guia, lo crearemos en la carpeta donde hayamos clonado el repositorio:
 ``` 
 cd 'C:\Users\Tu-usuario\repos\Alquilar-en-CABA'
 ``` 
@@ -16,7 +16,7 @@ python -m venv 'script-csv-kml'
 ```
 - agregar imagen comando
 
-Vas a notar que tarda un cachito, es normal. Cuando aparezca una nueva linea, el proceso habra terminado.
+Vas a notar que tarda unos momentos, es normal. Cuando aparezca una nueva linea de código, significara que el proceso habrá terminado.
 Este es el resultado:
 - agregar imagen resultado
 
@@ -24,7 +24,9 @@ Este es el resultado:
 
 ### 2. Activar el entorno 
 
-#### 2.1. Dirigite al directorio `Scripts` dentro del nuevo entorno.
+Siempre que querramos usar el script, debemos activar el entorno. Una vez activado, el script se ejecutara utilizando solo las dependencias que se hayan o quieran instalar.  
+
+#### 2.1. Para ello, dirigite al directorio `Scripts` dentro del nuevo entorno.
 ``` 
 cd 'script-csv-kml\Scripts'
 ```
