@@ -1,6 +1,6 @@
 # Convertir CSV a KML (QGIS - Deprecado*)
 
-## NOTA: Este es un metodo valido y muy sencillo para trabajar. Sin embargo, no es recomendado para este proyecto, ya que QGIS no reconoce colecciones de poligonos, por lo que algunos datos se perderan (en este caso, el barrio Retiro).
+NOTA: Este es un metodo valido y muy sencillo para trabajar. Sin embargo, no es recomendado para este proyecto, ya que QGIS no reconoce colecciones de poligonos, por lo que algunos datos se perderan (en este caso, el barrio Retiro).
 Se puede resolver como gisdude en este articulo, pero el objetivo en este proyecto es encontrar un metodo fácil y sencillo de seguir.
 
 Lo documento porque, si bien no sirve para las necesidades de este proyecto, es una tecnica valida para realizar la conversión sin pagar y sin necesidad de tener conocimientos de programación. 
