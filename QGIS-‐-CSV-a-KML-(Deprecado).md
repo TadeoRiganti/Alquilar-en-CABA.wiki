@@ -34,7 +34,9 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 1. Instalar QGIS.
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-version.png">
+
 <br>
+
 *Funciona en cualquier versión.*
 
 2. Descargar un dataset para convertir. 
