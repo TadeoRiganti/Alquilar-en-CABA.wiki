@@ -1,7 +1,7 @@
 # Guía para convertir datasets (.CSV) a capas de mapa (.KML) usando el software QGIS
 
 ## TOC
-1. Sobre el metodo
+1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Convertir-CSV-a-KML-(QGIS)#sobre-el-metodo)
 
 ## Sobre el metodo
 
