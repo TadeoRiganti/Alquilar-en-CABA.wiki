@@ -36,7 +36,7 @@ Transformar las tablas de datos de BA DATA almacenados en un formato tabular (CS
 
 ### 1) QGIS
 
-1. Descargar instalador de la pagina oficial.
+1. Descargar instalador de la [pagina oficial](https://www.qgis.org/download/).
 2. Seguir los pasos de instalación.
 
 ### 2) Materiales
