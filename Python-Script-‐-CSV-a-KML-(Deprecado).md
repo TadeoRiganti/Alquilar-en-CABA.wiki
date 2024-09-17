@@ -1,4 +1,4 @@
-# Script para convertir tablas de datos (CSV) a capas de mapa (KML)
+# Convertir datasets a capas de mapa mediante un script de python
 [Este documento tambien esta disponible como Google Colab](https://colab.research.google.com/drive/17U_0_fzL3nmyBmwvWpa43g_m1NPeLcVQ?usp=sharing)
 
 ## Tabla de contenidos
@@ -10,7 +10,7 @@
 
 ## Sobre el metodo
 
-*   **Titulo:**
+*   **Titulo:** Script para convertir tablas de datos (CSV) a capas de mapa (KML) mediante un Script de Python.
 *   **Descripción general:** Script de Python para convertir un documento formato .CSV que contiene datos geograficos con geometria WKT a un documento KML, para poder ser importado en Google Earth.
 *   **Autor:** [Shawn](https://gis.stackexchange.com/users/96775/shawn)
 *   **Fecha de creación:**  11/11/2022
