@@ -68,10 +68,10 @@ Abrir el administrador de fuentes de datos.
 
 ### Paso 3
 
-1. ...
-2. ...
-3. ...
-4. ...
+1. En la seccion `Formato de archivo`, seleccionar la opción `csv`.
+2. En la sección `Definición de Geometría`, seleccionar la opcion `Texto Bien Conocido (WKT)`
+3. En la misma sección, en `Campo de Gemotría` seleccionar la columna donde se encuentre este dato (en este caso es `wkt`) y seleccionar el tipo de geometría como `Polígono`. 
+4. En `SRC de la geometría`, elegir la opción `Default CRS`
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/QGIS-Paso_4-min.png">
 
