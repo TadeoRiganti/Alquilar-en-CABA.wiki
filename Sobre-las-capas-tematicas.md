@@ -10,8 +10,6 @@ Es una capa de mapa cuyo estilo visual se ha modificado para representar datos a
 
 Los mapas base sirven como mapa de referencia en el que superponer datos de capas y visualizar información geográfica y, como su nombre indica, constituyen la base porque proporcionan datos contextuales que condicionan la iterpretacion de los datos superpuestos[²](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas).
 
-<div align="center"><img width="360px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-mapa_base-tipos.png"></div>
-
 En Google MyMaps se pueden seleccionar 9 opciones:
 1. **Mapa estandar**; Aquel que utiliza Google Maps. Permite visualizar plazas, rutas, sitios de interes, etc.
 2. **Satelite**.
@@ -22,6 +20,8 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 7. **Físico claro**.
 8. **Físico oscuro**.
 9. **Rápidos**.
+
+<div align="center"><img width="360px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-mapa_base-tipos.png"></div>
 
 
 ## Fuentes citadas:
