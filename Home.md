@@ -15,8 +15,9 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 #### Planilla de seguimiento
 
 * [Obtener una copia de la planilla de seguimiento](#)
-* [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
 * [Exportar lista de alquileres](#)
+* [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
+
 
 ### Colaboradores
 
