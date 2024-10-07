@@ -8,6 +8,8 @@ Es una capa de mapa cuyo estilo visual se ha modificado para representar datos a
 
 #### Mapa base
 
+<div align="center"><img width="360px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-mapa_base-tipos.png"></div>
+
 
 
 ***
