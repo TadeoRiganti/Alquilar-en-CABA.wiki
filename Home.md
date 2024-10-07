@@ -6,13 +6,25 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 ### Usuarios
 
+#### Mapa interactivo
+
 * [Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)
 * [Agregar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Agregar-capas-de-mapa)
+
+#### Planilla de seguimiento
+
 * [Obtener una copia de la planilla de seguimiento](#)
 * [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
 * [Exportar lista de alquileres](#)
 
 ### Colaboradores
+
+#### Comunidad
+
+* [Como se puede aportar al proyecto](#)
+* [Normas de colaboración](#)
+
+#### Desarrollo
 
 * [Como usar la Base de Datos de la Ciudad](#)
 * [Procesar tablas de datos](#)
