@@ -27,6 +27,6 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 ## Fuentes citadas:
 
 1) Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
-2) ESRI, "Mapas base".
+2) ESRI, ["Mapas base"](https://pro.arcgis.com/es/pro-app/latest/help/mapping/map-authoring/author-a-basemap.htm#:~:text=Los%20mapas%20base%20sirven%20como,proporcionan%20contexto%20para%20su%20trabajo.).
 
 
