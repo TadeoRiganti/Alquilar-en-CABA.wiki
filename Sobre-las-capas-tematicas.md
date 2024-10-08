@@ -39,17 +39,18 @@ Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados c
 
 #### Estaciones de SUBTE
 
-Muestra las [estaciones de SUBTE⁵](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) y como es su conexión subteranea.
+Muestra las [estaciones de SUBTE⁵](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), identificandolas además con el color de su linea.
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-subte.png"></div>
 
 #### Estaciones de Ferrocarril
 
-...[⁶](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) dentro y fuera de la ciudad. Si bien se distinguen por color, no se relacionan con su identificación visual.
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-ferrocarril.png"></div>
 
 ### Mapa del delito
+
 
 ...[⁷](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
