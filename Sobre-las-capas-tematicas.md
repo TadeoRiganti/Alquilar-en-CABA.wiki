@@ -27,13 +27,13 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 
 Muestra la división de la ciudad [por barrios³](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). Los colores sirven para identificar a la comuna a la que pertenecen.
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-barrios.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-barrios.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que muestra los barrios que componen la ciudad."></div>
 
 #### Villas y asentamientos informales
 
 Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados corresponden a [2016⁴](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-villas_y_asentamientos_informales.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-villas_y_asentamientos_informales.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de las villas de emergencia y otros asentamientos informales."></div>
 
 ### Movilidad 
 
@@ -41,17 +41,19 @@ Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados c
 
 Muestra las [estaciones de SUBTE⁵](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), identificandolas además con el color de su linea.
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-subte.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-subte.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de todas las estaciones de SUBTE."></div>
 
 #### Estaciones de Ferrocarril
 
 Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) dentro y fuera de la ciudad. Si bien se distinguen por color, no se relacionan con su identificación visual.
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-ferrocarril.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-ferrocarril.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de todas las estaciones de ferrocarril."></div>
 
 #### Estaciones de Metrobus
 
-...[⁷](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra las [paradas del Metrobus⁷](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas).
+ 
+<div align="center"><img width="720px" src="#" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de todas las estaciones de metrobus."></div>
 
 #### Paradas de colectivo
 
