@@ -66,7 +66,7 @@ Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-e
 El Mapa del Delito es una [herramienta online](https://mapa.seguridadciudad.gob.ar/) con estadísticas fiables de criminalidad en la Ciudad. Gracias a estos datos, es posible dimensionar el problema de la inseguridad en la ciudad y analizar patrones. 
 Los datos utilizados surgen de las denuncias que se realizan en las distintas [comisarías de la Ciudad⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), los cuales son procesados y recopilados.
 
-Las siguientes capas tematicas muestran apenas una fracción de la información, para tener una idea general, no muy precisa, de las estadisticas que existen de la zona:
+Las siguientes capas tematicas muestran apenas una fracción de la información, para tener una idea general de las estadisticas que existen de la zona:
 
 #### Robo total
 
