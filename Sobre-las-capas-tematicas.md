@@ -63,8 +63,11 @@ Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-e
 
 ### Mapa del delito
 
+El Mapa del Delito es una [herramienta online](https://mapa.seguridadciudad.gob.ar/) con estadísticas fiables de criminalidad en la Ciudad. Gracias a estos datos, es posible dimensionar el problema de la inseguridad en la ciudad y analizar patrones. 
+Los datos utilizados surgen de las denuncias que se realizan en las distintas [comisarías de la Ciudad⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), los cuales son procesados y recopilados.
 
-...[⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Las siguientes capas tematicas muestran apenas una fracción de la información, para hacerse una idea general. 
+Si quieren investigar más, se recomienda usar el mapa del delito que ofrece la ciudad.
 
 #### Robo total
 
@@ -104,5 +107,5 @@ Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-e
 6. BA DATA, 2021-2022, [Dataset "Estaciones de Ferrocarril"](https://data.buenosaires.gob.ar/dataset/estaciones-ferrocarril)
 7. BA DATA, 2021-2024, [Dataset "Estaciones de Metrobus"](https://data.buenosaires.gob.ar/dataset/metrobus)
 8. BA DATA, 2021-2024, [Dataset "Paradas de colectivos"](https://data.buenosaires.gob.ar/dataset/colectivos-paradas)
-9. [Mapa del delito](https://mapa.seguridadciudad.gob.ar/)
+9. Policia de la ciudad, ["Mapa del delito"](https://policiadelaciudad.gob.ar/?q=content/mapa-del-delito).
 10. BA DATA, 2021-2023, [Dataset "Delitos 2023"](https://data.buenosaires.gob.ar/dataset/delitos).
