@@ -19,7 +19,7 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 8. **Físico oscuro**.
 9. **Rápidos**.
 
-
+<br> <hr> <br>
 
 ### Urbanismo
 
@@ -34,6 +34,8 @@ Muestra la división de la ciudad [por barrios³](https://github.com/TadeoRigant
 Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados corresponden a [2016⁴](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-villas_y_asentamientos_informales.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de las villas de emergencia y otros asentamientos informales."></div>
+
+<br> <hr> <br>
 
 ### Movilidad 
 
@@ -60,6 +62,8 @@ Muestra las [paradas del Metrobus⁷](https://github.com/TadeoRiganti/Alquilar-e
 Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) de las lineas zonales como interzonales.
 
 <div align="center"><img width="720px" src="#" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de todas las paradas de colectivo."></div>
+
+<br> <hr> <br>
 
 ### Mapa del delito
 
@@ -93,8 +97,7 @@ Muestra el indice de delitos relacionados con los [hurtos vehiculares¹⁰](http
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 
-<br><br><br>
-***
+<br> <hr> <br>
 
 ## Fuentes citadas:
 
