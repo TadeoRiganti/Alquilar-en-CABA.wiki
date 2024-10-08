@@ -1,16 +1,14 @@
 ## Capas tématicas
 
-### Definición
+Una capa tématica es una capa de mapa cuyo estilo visual se ha modificado para [representar datos asociados a esa capa¹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
 
-Es una capa de mapa cuyo estilo visual se ha modificado para representar datos asociados a esa capa[¹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
+### Mapa base
 
-### Tipos
-
-#### Mapa base
-
-Los mapas base sirven como mapa de referencia en el que superponer datos de capas y visualizar información geográfica y, como su nombre indica, constituyen la base porque proporcionan datos contextuales que condicionan la iterpretacion de los datos superpuestos[²](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas).
+Los mapas base sirven como [mapa de referencia²](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) en el que superponer datos de capas y visualizar información geográfica y, como su nombre indica, constituyen la base porque proporcionan datos contextuales que condicionan la iterpretacion de los datos superpuestos.
 
 En Google MyMaps se pueden seleccionar 9 opciones:
+<div align="center"><img width="360px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-mapa_base-tipos.png"></div>
+
 1. **Mapa estandar**; Aquel que utiliza Google Maps. Permite visualizar plazas, rutas, sitios de interes, etc.
 2. **Satelite**.
 3. **Relieve**; es igualito al mapa estandar (1), pero no se resaltan las rutas. 
@@ -21,12 +19,30 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 8. **Físico oscuro**.
 9. **Rápidos**.
 
-<div align="center"><img width="360px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-mapa_base-tipos.png"></div>
+
+
+### Urbanismo
+
+#### Barrios
+
+Muestra la división de la ciudad por barrios. Los colores sirven para identificar a la comuna a la que pertenecen.
+
+#### Villas y asentamientos informales
+
+Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados corresponden a [2016³](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
+
+### Movilidad 
+
+#### Estaciones de SUBTE
+#### Estaciones de Ferrocarril
+
+### Mapa del delito
 
 
 ## Fuentes citadas:
 
 1) Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
 2) ESRI, ["Mapas base"](https://pro.arcgis.com/es/pro-app/latest/help/mapping/map-authoring/author-a-basemap.htm#:~:text=Los%20mapas%20base%20sirven%20como,proporcionan%20contexto%20para%20su%20trabajo.).
+3) IDECBA, 2016, ["Localización de villas asentamientos y NHT por comuna. Ciudad de Buenos Aires."](https://www.estadisticaciudad.gob.ar/eyc/?p=58796)
 
 
