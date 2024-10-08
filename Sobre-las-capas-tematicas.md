@@ -49,32 +49,36 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-ferrocarril.png"></div>
 
-### Mapa del delito
-
+#### Estaciones de Metrobus
 
 ...[⁷](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-#### Robo total
+### Mapa del delito
+
 
 ...[⁸](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+
+#### Robo total
+
+...[⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png"></div>
 
 #### Robo automotor
 
-...[⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_automotor.png"></div>
 
 #### Hurto total
 
-...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+...[¹¹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png"></div>
 
 #### Hurto automotor
 
-...[¹¹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+...[¹²](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png"></div>
 
@@ -86,9 +90,11 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 3.  
 4. IDECBA, 2016, ["Localización de villas asentamientos y NHT por comuna. Ciudad de Buenos Aires."](https://www.estadisticaciudad.gob.ar/eyc/?p=58796)
 5. BA DATA, 2023, [Dataset "SUBTE: Estaciones"](https://data.buenosaires.gob.ar/dataset/subte-estaciones) 
-6. 
-7. 
+6. BA DATA, 2023, [Dataset "Estaciones de Ferrocarril"](https://data.buenosaires.gob.ar/dataset/estaciones-ferrocarril)
+7. BA DATA, 2023, [Dataset "Estaciones de Metrobus"](https://data.buenosaires.gob.ar/dataset/metrobus)
 8. 
 9. 
 10. 
+11. 
+12. 
 
