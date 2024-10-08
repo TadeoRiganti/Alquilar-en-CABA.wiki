@@ -32,4 +32,4 @@ Acepta el cuadro de dialogo. Opcionalmente podes darle un nombre al nuevo mapa.
 
 Una vez aceptado el cuadro de dialogo anterior, ya podés [usar el mapa](#) como quieras!
 <br><br>
-<img align="center" width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso5.png">
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso5.png"></div>
