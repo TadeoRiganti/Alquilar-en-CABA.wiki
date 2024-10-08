@@ -1,5 +1,3 @@
-# Guía para trabajar con un entorno virtual (en Windows)
-
 Para más informacion o alternativas, consulta la [documentacion oficial](https://docs.python.org/es/3.8/library/venv.html). <br>
 Opcionalmente, podés realizar el [tutorial oficial](https://docs.python.org/es/3/tutorial/venv.html). <br>
 
