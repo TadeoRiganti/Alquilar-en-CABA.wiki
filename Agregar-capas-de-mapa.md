@@ -14,7 +14,7 @@ La barra de búsqueda funciona de manera similar que la aplicación Google Maps.
 
 Una vez que hagas la búsqueda verás como se crea una nueva capa de mapa.
 
-<div><img align="center" alt="Vista del mapa interactivo con un plano entero de la ciudad. La capa de busqueda se encuentra activada, mostrando las ubicaciones de los 10 primeros resultados." src="#" ></div>
+<div><img align="center" alt="Vista del mapa interactivo con un plano entero de la ciudad. La capa de busqueda se encuentra activada, mostrando las ubicaciones de los 10 primeros resultados." src="#"></div>
 
 En el menu de la izquierda, podemos ver listado los 10 primeros resultados de la búsqueda.
 Si bien desde la aplicación no se puede conseguir mas resultados, es importante tener en cuenta que para realizar la busqueda se toma en cuenta el sector que se esta viendo en la pantalla y si tenemos o no alguna locacion seleccionada.
