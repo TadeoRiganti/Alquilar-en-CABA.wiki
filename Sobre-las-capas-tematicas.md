@@ -66,30 +66,29 @@ Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-e
 El Mapa del Delito es una [herramienta online](https://mapa.seguridadciudad.gob.ar/) con estadísticas fiables de criminalidad en la Ciudad. Gracias a estos datos, es posible dimensionar el problema de la inseguridad en la ciudad y analizar patrones. 
 Los datos utilizados surgen de las denuncias que se realizan en las distintas [comisarías de la Ciudad⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), los cuales son procesados y recopilados.
 
-Las siguientes capas tematicas muestran apenas una fracción de la información, para hacerse una idea general. 
-Si quieren investigar más, se recomienda usar el mapa del delito que ofrece la ciudad.
+Las siguientes capas tematicas muestran apenas una fracción de la información, para tener una idea general, no muy precisa, de las estadisticas que existen de la zona:
 
 #### Robo total
 
-...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra el indice de delitos relacionados al [robo¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), es decir en el cual se emplean metodos violentos. 
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Robo automotor
 
-...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra el indice de delitos relacionados al [robo violento de vehiculos¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). La capa muestra el puntaje general del barrio mes a mes de un mismo año.
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_automotor.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Hurto total
 
-...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra el indice de delitos relacionados con los [hurtos)¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) (robos sin violencia, por ejemplo; "carteristas", "arrebatadores", "pungas", etc).
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Hurto automotor
 
-...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra el indice de delitos relacionados con los [hurtos vehiculares¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas), por ejemplo; 
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
