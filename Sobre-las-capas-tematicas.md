@@ -97,5 +97,5 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 6. BA DATA, 2021-2022, [Dataset "Estaciones de Ferrocarril"](https://data.buenosaires.gob.ar/dataset/estaciones-ferrocarril)
 7. BA DATA, 2021-2024, [Dataset "Estaciones de Metrobus"](https://data.buenosaires.gob.ar/dataset/metrobus)
 8. BA DATA, 2021-2024, [Dataset "Paradas de colectivos"](https://data.buenosaires.gob.ar/dataset/colectivos-paradas)
-9. Mapa del delito
+9. [Mapa del delito](https://mapa.seguridadciudad.gob.ar/)
 10. BA DATA, 2021-2023, [Dataset "Delitos 2023"](https://data.buenosaires.gob.ar/dataset/delitos).
