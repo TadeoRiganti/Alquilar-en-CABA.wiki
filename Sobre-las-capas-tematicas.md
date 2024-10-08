@@ -25,13 +25,13 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 
 #### Barrios
 
-Muestra la división de la ciudad por barrios. Los colores sirven para identificar a la comuna a la que pertenecen.
+Muestra la división de la ciudad [por barrios³](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). Los colores sirven para identificar a la comuna a la que pertenecen.
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-barrios.png"></div>
 
 #### Villas y asentamientos informales
 
-Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados corresponden a [2016³](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
+Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados corresponden a [2016⁴](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). 
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-villas_y_asentamientos_informales.png"></div>
 
@@ -39,35 +39,55 @@ Permite visualizar donde se encuentran y que area ocupan. Los datos utilizados c
 
 #### Estaciones de SUBTE
 
+Muestra las estaciones de SUBTE⁵ y como es su conexión subteranea.
+
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-subte.png"></div>
 
 #### Estaciones de Ferrocarril
+
+...⁶
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-ferrocarril.png"></div>
 
 ### Mapa del delito
 
+...⁷
+
 #### Robo total
+
+...⁸
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png"></div>
 
 #### Robo automotor
 
+...⁹
+
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_automotor.png"></div>
 
 #### Hurto total
 
+...¹⁰
+
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png"></div>
 
 #### Hurto automotor
+
+...¹¹
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png"></div>
 
 
 ## Fuentes citadas:
 
-1) Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
-2) ESRI, ["Mapas base"](https://pro.arcgis.com/es/pro-app/latest/help/mapping/map-authoring/author-a-basemap.htm#:~:text=Los%20mapas%20base%20sirven%20como,proporcionan%20contexto%20para%20su%20trabajo.).
-3) IDECBA, 2016, ["Localización de villas asentamientos y NHT por comuna. Ciudad de Buenos Aires."](https://www.estadisticaciudad.gob.ar/eyc/?p=58796)
-
+1. Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
+2. ESRI, ["Mapas base"](https://pro.arcgis.com/es/pro-app/latest/help/mapping/map-authoring/author-a-basemap.htm#:~:text=Los%20mapas%20base%20sirven%20como,proporcionan%20contexto%20para%20su%20trabajo.).
+3.  
+4. IDECBA, 2016, ["Localización de villas asentamientos y NHT por comuna. Ciudad de Buenos Aires."](https://www.estadisticaciudad.gob.ar/eyc/?p=58796)
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
 
