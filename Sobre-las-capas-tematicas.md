@@ -53,14 +53,18 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 
 ...[⁷](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-### Mapa del delito
-
+#### Paradas de colectivo
 
 ...[⁸](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-#### Robo total
+### Mapa del delito
+
 
 ...[⁹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+
+#### Robo total
+
+...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png"></div>
 
@@ -72,13 +76,13 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 
 #### Hurto total
 
-...[¹¹](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png"></div>
 
 #### Hurto automotor
 
-...[¹²](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png"></div>
 
@@ -87,14 +91,11 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 
 1. Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
 2. ESRI, ["Mapas base"](https://pro.arcgis.com/es/pro-app/latest/help/mapping/map-authoring/author-a-basemap.htm#:~:text=Los%20mapas%20base%20sirven%20como,proporcionan%20contexto%20para%20su%20trabajo.).
-3.  
+3. BA DATA, 2021-2024, [Dataset "Barrios"](https://data.buenosaires.gob.ar/dataset/barrios)
 4. IDECBA, 2016, ["Localización de villas asentamientos y NHT por comuna. Ciudad de Buenos Aires."](https://www.estadisticaciudad.gob.ar/eyc/?p=58796)
-5. BA DATA, 2023, [Dataset "SUBTE: Estaciones"](https://data.buenosaires.gob.ar/dataset/subte-estaciones) 
-6. BA DATA, 2023, [Dataset "Estaciones de Ferrocarril"](https://data.buenosaires.gob.ar/dataset/estaciones-ferrocarril)
-7. BA DATA, 2023, [Dataset "Estaciones de Metrobus"](https://data.buenosaires.gob.ar/dataset/metrobus)
-8. BA DATA, 2023, [Dataset "Delitos 2023"](https://data.buenosaires.gob.ar/dataset/delitos)
-9. 
-10. 
-11. 
-12. 
-
+5. BA DATA, 2021-2022, [Dataset "SUBTE: Estaciones"](https://data.buenosaires.gob.ar/dataset/subte-estaciones) 
+6. BA DATA, 2021-2022, [Dataset "Estaciones de Ferrocarril"](https://data.buenosaires.gob.ar/dataset/estaciones-ferrocarril)
+7. BA DATA, 2021-2024, [Dataset "Estaciones de Metrobus"](https://data.buenosaires.gob.ar/dataset/metrobus)
+8. BA DATA, 2021-2024, [Dataset "Paradas de colectivos"](https://data.buenosaires.gob.ar/dataset/colectivos-paradas)
+9. Mapa del delito
+10. BA DATA, 2021-2023, [Dataset "Delitos 2023"](https://data.buenosaires.gob.ar/dataset/delitos).
