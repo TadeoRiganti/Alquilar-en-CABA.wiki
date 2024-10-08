@@ -11,21 +11,21 @@ Ni bien entres, vas a notar una leyenda que dice "Este mapa fue creado por un us
 <br>
 Hace click en el menu del archivo; en el icono `  ⋮  ` _(3 puntos verticales)_.
 <br><br>
-<img align="center" width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1-zoom.png">
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso1-zoom.png"></div>
 <br><br>
 
 ### Paso 3
 
 En el menú contextual, elegi la opción que diga `Copiar mapa`.
 
-<img align="center" width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso3.png">
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso3.png"></div>
 <br><br>
 
 ### Paso 4
 
 Acepta el cuadro de dialogo. Opcionalmente podes darle un nombre al nuevo mapa.
 
-<img align="center" width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso4.png">
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/guia-my-map-paso4.png"></div>
 <br><br>
 
 ### Listo!
