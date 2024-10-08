@@ -87,6 +87,9 @@ Muestra las [estaciones de Ferrocarril⁶](https://github.com/TadeoRiganti/Alqui
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png"></div>
 
 
+
+***
+
 ## Fuentes citadas:
 
 1. Eos Data Analytics, [Mapa SIG: Tipos De Mapas Interactivos Y Aplicaciones](https://eos.com/es/blog/mapa-sig/).
