@@ -27,7 +27,7 @@ En Google MyMaps se pueden seleccionar 9 opciones:
 
 Muestra la división de la ciudad [por barrios³](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas). Los colores sirven para identificar a la comuna a la que pertenecen.
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-barrios.png" alt="Capa temática superpuesta a un mapa de Buenos Aires que muestra los barrios que componen la ciudad."></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-barrios.png" alt="Mapa coropletico que muestra las areas de los barrios que componen la ciudad. Cada barrio esta asociado a un color que corresponde con la comuna a la que pertenece."></div>
 
 #### Villas y asentamientos informales
 
@@ -57,7 +57,9 @@ Muestra las [paradas del Metrobus⁷](https://github.com/TadeoRiganti/Alquilar-e
 
 #### Paradas de colectivo
 
-...[⁸](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
+Muestra las [paradas de Colectivo⁸](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas) de las lineas zonales como interzonales.
+
+<div align="center"><img width="720px" src="#" alt="Capa temática superpuesta a un mapa de Buenos Aires que visualiza la localización exacta de todas las paradas de colectivo."></div>
 
 ### Mapa del delito
 
@@ -68,25 +70,25 @@ Muestra las [paradas del Metrobus⁷](https://github.com/TadeoRiganti/Alquilar-e
 
 ...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_total.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Robo automotor
 
 ...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_automotor.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-robo_automotor.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Hurto total
 
 ...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_total.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 #### Hurto automotor
 
 ...[¹⁰](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas#fuentes-citadas)
 
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/capas_tematicas-hurto_automotor.png" alt="Mapa coropletico que visualiza el indice de delitos cometidos en cada barrio de la ciudad. Utiliza una escala de color estandar (del amarillo al bordo oscuro) que cambia según el mes indicado."></div>
 
 
 <br><br><br>
