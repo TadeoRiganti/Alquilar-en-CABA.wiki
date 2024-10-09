@@ -8,7 +8,7 @@ Es una planilla que sirve en principio para centralizar el relevamiento de alqui
 
 <br>
 
-Cuenta además con un modulo de exportación que sirve para generar una capa de mapa que muestre una descripción más spfisticada de los datos clave de cada inmueble.  
+Cuenta además con un modulo de exportación que sirve para generar una capa de mapa que muestre una descripción más sofisticada de los datos clave de cada inmueble.  
 
 <div align="center"><img width="720px" alt="Infografia que ilustra la conexión entre la planilla y el mapa interactivo " src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/Infografia-planilla-mapa.png"></div>
 
