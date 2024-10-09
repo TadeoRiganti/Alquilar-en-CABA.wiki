@@ -10,7 +10,7 @@ Es una opción util si tenes una lista muy corta, asi como tambien en el caso de
 
 <br>
 
-<div align"center"><img width="720px" alt="Vista del mapa de la ciudad vacio. En color rojo se resalta la ubicacion de la barra de búsqueda." src="#"></div>
+<div align="center"><img width="720px" alt="Vista del mapa de la ciudad vacio. En color rojo se resalta la ubicacion de la barra de búsqueda." src="#"></div>
 
 <br>
 
@@ -19,7 +19,7 @@ Si bien depende del tamaño de tu lista, esta tarea en general consume demandar 
 
 <br>
 
-<div align"center"><img width="720px" alt="Vista del mapa de la ciudad con varios pines de ubicación. Uno de los pines esta seleccionado y muestra una ventana emergente mostrando los datos del elemento." src="#"></div>
+<div align="center"><img width="720px" alt="Vista del mapa de la ciudad con varios pines de ubicación. Uno de los pines esta seleccionado y muestra una ventana emergente mostrando los datos del elemento." src="#"></div>
 
 <br>
 
@@ -34,32 +34,32 @@ Si no tenes una lista con la cual seguir estos pasos, podés usar una [copia de 
 
 1. En una planilla de calculo, listar en 2 columnas los enlaces y las direcciones de los alquileres. Se recomienda agregar el enlace para poder visitar el anuncio desde el mapa. 
 
-<div align"center"><img width="720px" alt="Una lista de datos en una planilla de calculo. El nombre del campo de la primer columna se llama 'publicación_alquiler' y el segundo campo 'direccion'. " src="#"></div> <br>
+<div align="center"><img width="720px" alt="Una lista de datos en una planilla de calculo. El nombre del campo de la primer columna se llama 'publicación_alquiler' y el segundo campo 'direccion'. " src="#"></div> <br>
 
 2. Exportar documento en formato `.CSV`.
 
-<div align"center"><img width="720px" alt="Camino del cursor para acceder a la opción de exportación. " src="#"></div> <br>
+<div align="center"><img width="720px" alt="Camino del cursor para acceder a la opción de exportación. " src="#"></div> <br>
 
 3. Abrir el mapa interactivo, agregar una nueva capa y en la opción `Importar` abrir el documento recientemente descargado.
 
-<div align"center"><img width="720px" alt="Camino del cursor para acceder a la opción de importación. " src="#"></div> <br>
+<div align="center"><img width="720px" alt="Camino del cursor para acceder a la opción de importación. " src="#"></div> <br>
 
 4. Aparecera una ventana emergente consultando por la columna con las direcciones. <br>
 Marca la casilla que corresponda. Si usaste la lista de esta guia, deberás marcar la casilla `Direccion`.
 
-<div align"center"><img width="720px" alt="Captura de pantalla de la ventana emergente." src="#"></div> <br>
+<div align="center"><img width="720px" alt="Captura de pantalla de la ventana emergente." src="#"></div> <br>
 
 5. Aparecera otra ventana emergente consultando cual deberia ser la columna a utilizar como `Titulo`. <br>
 Marca la casilla que corresponda. Si usaste la lista de esta guia, deberás marcar la casilla `Publicacion`.
 
-<div align"center"><img width="720px" alt="Captura de pantalla de la ventana emergente." src="#"></div> <br>
+<div align="center"><img width="720px" alt="Captura de pantalla de la ventana emergente." src="#"></div> <br>
 
 Listo! Luego de una pequeña espera, se cargaran todas las ubicaciones. <br>
 Opcionalmente podés [cambiar el estilo de los pines](#) como creas más conveniente.
 
 Si seleccionas cualquiera de los pines, se abrira una ventanita emergente con los datos del elemento de tu lista. En este caso se visualizaia el enlace de la publicación seguido por el dato de la dirección.
 
-<div align"center"><img width="720px" alt="Captura de pantalla de los datos del pin seleccionado" src="#"></div> <br>
+<div align="center"><img width="720px" alt="Captura de pantalla de los datos del pin seleccionado" src="#"></div> <br>
 
 <br>
 
@@ -72,7 +72,7 @@ Si seleccionas cualquiera de los pines, se abrira una ventanita emergente con lo
 Como habras notado en el anterior metodo, todos los datos que esten en la hoja de calculos seran mostrados en la ventanita. <br>
 Con un poco de ingenio es posible crear una descripción personalizada:
 
-<div align"center"><img width="360px" alt="Diseño de la ventanita generado por la planilla de seguimiento" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div> <br>
+<div align="center"><img width="360px" alt="Diseño de la ventanita generado por la planilla de seguimiento" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
 
 <br>
 
