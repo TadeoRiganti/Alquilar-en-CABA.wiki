@@ -30,7 +30,8 @@ Habras de repetir estos 2 pasos una dirección por vez, hasta completar tu lista
 
 <br>
 
-Luego podrás modificar cada pin con datos relevantes. Realizar esta ultima tarea de manera manual consume bastante tiempo, por lo que si es importante para vos, se aconseja el segundo o el tercer metodo. 
+Como se puede ver, no ofrece mucha más información, por lo que cualquier dato relacionado a la publicación deberia ser agregado también de manera manual.
+Por eso es mejor usar cualquiera de los metodos siguientes.
 
 <br>
 
