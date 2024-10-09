@@ -9,6 +9,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 #### Mapa interactivo
 
 * [Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)
+* [Como agregar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Agregar-direcciones-alquileres)
 * [Sobre las capas tematicas](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas)
 * [Agregar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Agregar-capas-de-mapa)
 
