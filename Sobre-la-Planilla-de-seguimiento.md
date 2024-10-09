@@ -16,7 +16,7 @@ Cuenta además con un modulo de exportación que sirve para generar una capa de 
 
 De esta manera, se mejora la experiencia de uso y además el usuario se **evita tener que cargar estos datos de manera manual** por cada marcador de la lista.
 
-<div align="center"><img width="720px" alt="Captura de pantalla del mensaje que se obtiene" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
+<div align="center"><img width="360px" alt="Captura de pantalla del mensaje que se obtiene" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
 
 
 ## Tabla de contenidos
