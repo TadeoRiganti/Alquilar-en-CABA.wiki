@@ -1,5 +1,4 @@
-Este es un metodo valido y muy sencillo para trabajar, simplemente no sirve para este proyecto en particular porque el software QGIS no reconoce colecciones de poligonos*, lo que provoca que se pierdan datos en el proceso (en este caso, el barrio Retiro).
-Se puede resolver como gisdude en este [articulo](https://gis.stackexchange.com/questions/238354/qgis-does-not-show-the-geometry-collection-polygons-from-json-file), pero el objetivo en este proyecto es encontrar un metodo fácil y sencillo de seguir.
+Este es un metodo valido y muy sencillo para trabajar, aunque con ciertas limitaciones que veremos más adelante.
 
 ## TOC
 1. [Sobre el metodo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Convertir-CSV-a-KML-(QGIS)#sobre-el-metodo)
