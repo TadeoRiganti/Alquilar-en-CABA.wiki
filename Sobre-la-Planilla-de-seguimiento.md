@@ -46,9 +46,6 @@ De esta manera, se mejora la experiencia de uso y además el usuario se **evita 
 
 ### Automatizar tareas
 
-Al guardar el enlace de la publicación, se utilizan funciones de extraccion de datos web para **rellenar automaticamente** los datos de la planilla.
-
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
 
 
 
@@ -98,3 +95,9 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**.
 
 <div align="center"><img width="720px" alt="Captura de pantalla del modulo de configuración" src=""></div>
+
+Esta funcionalidad se encuentra desarticulada por [varios motivos](#). <br>
+Una vez [conectado el modulo](#) y activado en esta pestaña, se habilita la planilla extraiga los datos sobre el inmueble **de manera automatica**.
+ <br> Es decir que con solo cargar el enlace, la planilla se carga sola:  
+
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
