@@ -68,7 +68,7 @@ Permite que el usuario pueda hacer un primer analisis y filtrado.
 
 <br>
 
-<div align="center"><img width="720px" alt="" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png"></div>
+<div align="center"><img alt="" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png"></div>
 
 <br>
 
@@ -89,7 +89,7 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 
 <br>
 
-<div align="center"><img width="720px" alt="Previsualización de la ventana emergente" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
+<div align="center"><img width="720px" alt="Previsualización de la ventana emergente" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/prev-mapa-interactivo.png"></div>
 
 <br>
 
