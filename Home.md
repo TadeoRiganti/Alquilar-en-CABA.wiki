@@ -8,6 +8,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Mapa interactivo
 
+* [Sobre el mapa interactivo](#)
 * [Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)
 * [Como agregar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Agregar-direcciones-alquileres)
 * [Sobre las capas tematicas](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas)
@@ -15,6 +16,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Planilla de seguimiento
 
+* [Sobre la planilla de seguimiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento)
 * [Obtener una copia de la planilla de seguimiento](#)
 * [Exportar lista de alquileres](#)
 * [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
@@ -24,7 +26,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Comunidad
 
-* [Como se puede aportar al proyecto](#)
+* [Como aportar al proyecto](#)
 * [Normas de colaboración](#)
 
 #### Desarrollo
