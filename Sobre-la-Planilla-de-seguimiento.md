@@ -79,8 +79,15 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 
 ### Configurar carga automatica
 
-En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**. <br>
-Esta funcionalidad se encuentra desarticulada por varios motivos que pueden resultar problematicos, como se describe en el articulo ["Sobre el modulo de Extracción de datos"](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#modulo-de-extraccion-de-datos). 
+En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**. 
+
+<br>
+
+Esta funcionalidad se encuentra inicialmente desarticulada por [varios motivos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#modulo-de-extraccion-de-datos). 
+
+Aunque esta desarrollada de una manera que [minimiza y limita las consecuencias de mal uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#solucion), esta separada para evitar el uso negligente por parte del usuario.
+
+Como ultimo obstaculo, para que funcione se debe leer y aceptar una serie de condiciones de uso, como se puede ver en la siguiente imagen:
 
 <br>
 
