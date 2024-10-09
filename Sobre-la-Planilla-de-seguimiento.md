@@ -92,11 +92,12 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 
 ### Configuración
 
-En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**.
+En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**. <br>
+Esta funcionalidad se encuentra desarticulada por varios motivos descritos en el articulo ["Motivos"](#). <br>
 
-<div align="center"><img width="720px" alt="Captura de pantalla del modulo de configuración" src=""></div>
+<div align="center"><img width="720px" alt="Captura de pantalla del modulo de configuración" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/planilla_seguimiento-config.gif"></div>
 
-Esta funcionalidad se encuentra desarticulada por [varios motivos](#). <br>
+
 Una vez [conectado el modulo](#) y activado en esta pestaña, se habilita la planilla extraiga los datos sobre el inmueble **de manera automatica**.
  <br> Es decir que con solo cargar el enlace, la planilla se carga sola:  
 
