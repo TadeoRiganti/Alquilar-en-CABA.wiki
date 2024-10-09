@@ -35,19 +35,13 @@ De esta manera, se mejora la experiencia de uso y además el usuario se **evita 
 
 ### Herramienta de analisis y seguimiento
 
-Permite **centralizar** el relevamiento que haga el usuario y ofrece un metodo para tipificar cada publicacion de sistematica.
-Permite que el usuario pueda hacer un primer analisis y filtrado.
-<br><br>  
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png">
-<br><br>
 
 
 ### Transformacion de los datos en una capa de mapa
 
-Una vez ingresados todos los enlaces y completado la planilla, se genera automaticamente una nueva tabla de datos que al ser descargada en formato '.CSV' puede **cargar en el mapa interactivo**. Esto es util cuando el usuario tiene muchas publicaciones relevadas.
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Infografias/infografia-relacion-tabla-mapa.png">
+
 
 
 ### Automatizar tareas
@@ -61,17 +55,38 @@ Al guardar el enlace de la publicación, se utilizan funciones de extraccion de 
 ## Arquitectura
 
 La planilla de carga se divide en 3 pestañas:
-1. Planilla de carga
-1. Relevamiento
-1. Modulo extraccion de datos
+1. Relevamiento de alquileres
+1. Exportación capa de mapa.
+1. Configuración
 
-### Planilla de carga
-Transforma automaticamente los datos del relevamiento de manera tal que, tras ser exportada en formato .CSV, pueda implementarse en el mapa interactivo:
-**Agrega todas las direcciones** de los alquileres relevados.
-Provee una **descripcion breve** sobre el aviso publicado.
+<br>
 
 ### Relevamiento de alquileres
-Es una planilla que permite **almacenar los enlaces de las publicaciones** que tenga vistas el usuario y ofrece un sistema para tipificarlas. 
 
-### Modulo de extraccion de datos
+Permite **centralizar** el relevamiento que haga el usuario y ofrece un metodo para tipificar cada publicacion de sistematica. <br>
+Permite que el usuario pueda hacer un primer analisis y filtrado.
+
+<br>
+
+<div align="center"><img width="720px" alt="" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-planilla-completa.png"></div>
+
+<br>
+
+### Exportación capa de mapa
+
+Una vez ingresados todos los enlaces y completado la planilla de `Relevamiento de alquileres`, esta pestaña transforma automaticamente los datos para generar una nueva tabla, la cual al ser importada en el mapa interactivo mejora la descripción de cada marcador con datos clave.
+
+- **Agrega todas las direcciones** de los alquileres relevados.
+- Provee una **descripcion breve** sobre el aviso publicado.
+
+<br>
+
+<div align="center"><img width="720px" alt="Captura de pantalla del modulo de exportación" src=""></div>
+
+<br>
+
+### Configuración
+
 En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**.
+
+<div align="center"><img width="720px" alt="Captura de pantalla del modulo de configuración" src=""></div>
