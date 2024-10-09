@@ -58,5 +58,8 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Buenos Aires Data](https://data.buenosaires.gob.ar/dataset/)
 * [Mapa interactivo de CABA](https://mapa.buenosaires.gob.ar/mapas/?lat=-34.605096&lng=-58.381176&zl=12&modo=transporte)
 * [Mapa del delito](https://mapa.seguridadciudad.gob.ar/)
+* [Mapa del ruido](https://epok.buenosaires.gob.ar/pub/mapa/apra/medicion_de_ruido/)
+
 * [Devs Google](https://developers.google.com/?hl=es-419)
+
 
