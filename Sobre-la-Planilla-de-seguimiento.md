@@ -72,16 +72,24 @@ Permite que el usuario pueda hacer un primer analisis y filtrado.
 
 <br>
 
-### Exportación capa de mapa
+### Lista de alquileres
 
-Una vez ingresados todos los enlaces y completado la planilla de `Relevamiento de alquileres`, esta pestaña transforma automaticamente los datos para generar una nueva tabla, la cual al ser importada en el mapa interactivo mejora la descripción de cada marcador con datos clave.
+Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña transforma automaticamente los datos para generar una nueva tabla, la cual al ser importada en el mapa interactivo mejora la descripción de cada marcador con datos clave.
 
-- **Agrega todas las direcciones** de los alquileres relevados.
-- Provee una **descripcion breve** sobre el aviso publicado.
+<div align="center"><img width="720px" alt="Captura de pantalla del modulo de exportación" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/planilla_seguimiento-exportar_lista.png"></div>
 
 <br>
 
-<div align="center"><img width="720px" alt="Captura de pantalla del modulo de exportación" src=""></div>
+- Agrega todas las **direcciones** de los alquileres relevados.
+- Provee una **descripcion breve** sobre el aviso publicado:
+    - Precio
+    - Area
+    - Titulo de la publicación
+    - Enlace de la publicación.
+
+<br>
+
+<div align="center"><img width="720px" alt="Previsualización de la ventana emergente" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
 
 <br>
 
