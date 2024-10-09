@@ -10,16 +10,27 @@ Es una opción util si tenes una lista muy corta, asi como tambien en el caso de
 
 <br>
 
-<div align="center"><img width="720px" alt="Vista del mapa de la ciudad vacio. En color rojo se resalta la ubicacion de la barra de búsqueda." src="#"></div>
+<div align="center"><img width="720px" alt="Vista del mapa de la ciudad vacio. En color rojo se resalta la ubicacion de la barra de búsqueda." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/agregar_alquileres_metodo_1-2.png"></div>
 
 <br>
 
-Habras de buscar una dirección por vez, hasta completar la carga. Luego podrás modificar cada pin con datos relevantes. <br>
-Si bien depende del tamaño de tu lista, esta tarea en general consume demandar bastante tiempo.
+Con la capa de `Relevamiento de alquileres` seleccionada, haz click en el botón con el icono ` + `.
 
 <br>
 
-<div align="center"><img width="720px" alt="Vista del mapa de la ciudad con varios pines de ubicación. Uno de los pines esta seleccionado y muestra una ventana emergente mostrando los datos del elemento." src="#"></div>
+<div align="center"><img width="720px" alt="Vista del mapa de la ciudad. En color rojo se resalta la ubicacion del boton para agregar la dirección." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/agregar_alquileres_metodo_1-4.png"></div>
+
+<br>
+
+Habras de repetir estos 2 pasos una dirección por vez, hasta completar tu lista.
+
+<br>
+
+<div align="center"><img width="720px" alt="Vista del mapa de la ciudad. En el menu izquierdo se ve la nueva direccion en la capa 'Relevamiento de alquileres'." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/agregar_alquileres_metodo_1-5.png"></div>
+
+<br>
+
+Luego podrás modificar cada pin con datos relevantes. Realizar esta ultima tarea de manera manual consume bastante tiempo, por lo que si es importante para vos, se aconseja el segundo o el tercer metodo. 
 
 <br>
 
