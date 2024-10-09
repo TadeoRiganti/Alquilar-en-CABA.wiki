@@ -39,7 +39,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 * [Sobre Google MyMaps](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/My-Maps-%E2%80%90-Implementacion)
 * [Sobre Google Sheets](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion)
-* [Sobre la Planilla de carga](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga)
+* [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
 
 ### Técnicas
 
