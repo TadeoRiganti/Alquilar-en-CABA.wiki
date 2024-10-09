@@ -39,7 +39,7 @@ Por eso es mejor usar cualquiera de los metodos siguientes.
 
 <br>
 
-### Carga en lote
+### Importar con un documento CSV
 
 En caso de tener más de 10 direcciones, se aconseja realizar la carga usando una planilla de calculos (Excel, Google Sheets, Libre Office, etc).
 Si no tenes una lista con la cual seguir estos pasos, podés usar una [copia de la lista](https://docs.google.com/spreadsheets/d/1-bVgAMzQtZID9GEgxRCA7EY8F1wnuT_CeEOOLYTrBXI/copy) utilizada en esta guia.
