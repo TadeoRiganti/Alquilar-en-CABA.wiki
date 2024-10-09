@@ -4,9 +4,9 @@ En esta pagina encontrarás información sobre esta herramienta; para que sirve,
 
 1. [Descripcion](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#descripci%C3%B3n)
 2. [Arqutectura](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#arquitectura)
-   - [Relevamiento alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#arquitectura#relevamiento-de-alquileres)
-   - [Lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#arquitectura#lista-de-alquileres)
-   - [Configurar carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#arquitectura#configurar-carga-automatica)
+   - [Relevamiento alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#relevamiento-de-alquileres)
+   - [Lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#lista-de-alquileres)
+   - [Configurar carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#configurar-carga-automatica)
 
 <hr>
 
