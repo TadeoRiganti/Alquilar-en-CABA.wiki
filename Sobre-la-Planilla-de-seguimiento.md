@@ -81,13 +81,16 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 
 En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**. 
 
+<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
+
 <br>
 
-Esta funcionalidad se encuentra inicialmente desarticulada por [varios motivos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#modulo-de-extraccion-de-datos). 
+<br>
 
-Aunque esta desarrollada de una manera que [minimiza y limita las consecuencias de mal uso](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#solucion), esta separada para evitar el uso negligente por parte del usuario.
+Esta funcionalidad se encuentra desconectada por [varios motivos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#modulo-de-extraccion-de-datos), aunque por sobre todo, para evitar que el usuario la utilice de manera negligente.
+Si bien esta desarrollada para [minimizar las llamadas al servidor](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#solucion), como la mayoria no lee la letra chica, lamentablemente es necesario tomar medidas preventivas.
 
-Como ultimo obstaculo, para que funcione se debe leer y aceptar una serie de condiciones de uso, como se puede ver en la siguiente imagen:
+Para que funcione se debe leer una serie de condiciones de uso (de una linea), y hasta que no se acepten, la funcionalidad no se activara:
 
 <br>
 
@@ -100,4 +103,4 @@ Una vez [conectado el modulo](#) y activado en esta pestaña, se habilita la pla
 
 <br>
 
-<img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
+
