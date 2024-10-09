@@ -1,3 +1,17 @@
+En esta pagina encontrarás información sobre esta herramienta; para que sirve, como se relaciona con el mapa interactivo y una breve introducción a sus partes.
+
+## Tabla de contenidos
+
+1. [Descripcion](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento/_edit#descripci%C3%B3n)
+2. [Arqutectura](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento/_edit#arquitectura)
+   - [Relevamiento alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento/_edit#relevamiento-de-alquileres)
+   - [Lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento/_edit#lista-de-alquileres)
+   - [Configurar carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento/_edit#configurar-carga-automatica)
+
+<hr>
+
+<br>
+
 ## Descripción
 
 Es una planilla que sirve en principio para centralizar el relevamiento de alquileres y cuenta con herramientas para tipificar cada publicación con datos clave, de manera que el usuario pueda crear una vista de filtro y reducir la lista. 
@@ -18,43 +32,16 @@ De esta manera, se mejora la experiencia de uso y además el usuario se **evita 
 
 <div align="center"><img width="360px" alt="Captura de pantalla del mensaje que se obtiene" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
 
+<hr>
 
-## Tabla de contenidos
-
-1. [Objetivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#objetivo)
-1. [Funcionalidades](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#funcionalidades)
-1. [Arquitectura](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Planilla-de-carga#arquitectura)
-
-## Objetivo
-
-1. **Exportar** la lista en formato **CSV**.
-1. **Facilitar el seguimiento** de las publicaciones.
-1. **Agilizar el mantenimiento** de la lista.
-
-## Funcionalidades
-
-### Herramienta de analisis y seguimiento
-
-
-
-
-### Transformacion de los datos en una capa de mapa
-
-
-
-
-
-### Automatizar tareas
-
-
-
+<br>
 
 ## Arquitectura
 
-La planilla de carga se divide en 3 pestañas:
-1. Relevamiento de alquileres
+Esta herramienta se divide en 3 pestañas:
+1. Relevamiento de alquileres.
 1. Exportación capa de mapa.
-1. Configuración
+1. Configurar carga automatica.
 
 <br>
 
@@ -90,7 +77,7 @@ Una vez completada la planilla de `Relevamiento de alquileres`, esta pestaña tr
 
 <br>
 
-### Configuración
+### Configurar carga automatica
 
 En esta pagina se puede conectar el modulo que permite **automatizar la carga de datos**. <br>
 Esta funcionalidad se encuentra desarticulada por varios motivos que pueden resultar problematicos, como se describe en el articulo ["Sobre el modulo de Extracción de datos"](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#modulo-de-extraccion-de-datos). 
@@ -103,5 +90,7 @@ Esta funcionalidad se encuentra desarticulada por varios motivos que pueden resu
 
 Una vez [conectado el modulo](#) y activado en esta pestaña, se habilita la planilla extraiga los datos sobre el inmueble **de manera automatica**.
  <br> Es decir que con solo cargar el enlace, la planilla se carga sola:  
+
+<br>
 
 <img align="center" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif">
