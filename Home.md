@@ -35,6 +35,13 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Procesar tablas de datos](#)
 * [Armar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Armar-capas-de-mapa)
 
+#### Técnicas
+
+* [Configurar entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Guia-entorno-virtual)
+* [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
+* [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado))
+* [No-Code - Conversion WKT-KML](#)
+
 ## Documentación tecnica
 
 ### Implementación
@@ -43,12 +50,9 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Sobre Google Sheets](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion)
 * [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
 
-### Técnicas
+### Extraccion de datos web
 
-* [Configurar entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Guia-entorno-virtual)
-* [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
-* [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado))
-* [No-Code - Conversion WKT-KML](#)
+- [101: Extraccion de datos web](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)
 
 ### Glosario
 
