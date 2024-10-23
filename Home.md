@@ -53,6 +53,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 ### Extraccion de datos web
 
 - [101: Extraccion de datos web](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)
+- [102: Buenas practicas del Web Scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping)
 
 ### Glosario
 
