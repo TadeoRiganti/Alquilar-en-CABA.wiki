@@ -21,8 +21,13 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Sobre la planilla de seguimiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento)
 * [Obtener una copia de la planilla de seguimiento](#)
 * [Exportar lista de alquileres](#)
-* [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
 
+#### Activar carga automatica
+
+* [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
+* [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
+* [101: Extraccion de datos web](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)
+* [102: Buenas practicas del Web Scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping)
 
 ### Colaboradores
 
@@ -52,10 +57,6 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Sobre Google Sheets](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sheets-%E2%80%90-Implementacion)
 * [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
 
-### Extraccion de datos web
-
-- [101: Extraccion de datos web](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)
-- [102: Buenas practicas del Web Scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping)
 
 ### Glosario
 
