@@ -1,4 +1,4 @@
-En esta pagina vamos a listar distintos metodos para agregar direcciones al mapa.
+En esta pagina vamos a listar distintos metodos para agregar marcadores al mapa.
 Vamos a listar desde la tecnica más sencilla hasta la planilla de seguimiento.
 
 ## Metodos
@@ -78,15 +78,4 @@ Si seleccionas cualquiera de los pines, se abrira una ventanita emergente con lo
 <hr>
 
 <br>
-
-### Planilla de seguimiento
-
-Como habras notado en el anterior metodo, todos los datos que esten en la hoja de calculos seran mostrados en la ventanita. <br>
-Con un poco de ingenio es posible crear una descripción personalizada:
-
-<div align="center"><img width="360px" alt="Diseño de la ventanita generado por la planilla de seguimiento" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/clip-mensaje-flotante.png"></div>
-
-<br>
-
-...
 
