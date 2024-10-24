@@ -53,3 +53,9 @@ Lorem ipsum.
 <div align="center"><img alt="Vista general de la interface. Se observan 2 nuevos marcadores en el mapa." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_5.png"></div>
 
 <br>
+
+## Tip
+
+Es posible modificar el estilo de marcadores de la lista para poder identificarlos mejor. 
+Ve a la guia ["Cambiar estilo de los marcadores de mapa"](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Cambiar-estilo-de-los-marcadores-de-mapa) para aprender a hacerlo.
+
