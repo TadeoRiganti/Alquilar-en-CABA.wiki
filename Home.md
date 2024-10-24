@@ -22,7 +22,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Obtener una copia de la planilla de seguimiento](#)
 * [Exportar lista de alquileres](#)
 
-#### Activar carga automatica
+#### Módulo de extraccion de datos web
 
 * [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
 * [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
