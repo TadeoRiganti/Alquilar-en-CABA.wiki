@@ -10,10 +10,10 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 * [Sobre el mapa interactivo](#)
 * [Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)
+* [Sobre las capas tematicas](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas)
 * [Importar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Importar-lista-de-alquileres)
 * [Metodos para agregar marcadores en el mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Metodos-para-agregar-marcadores-en-el-mapa)
 * [Cambiar estilo de los marcadores de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Cambiar-estilo-de-los-marcadores-de-mapa)
-* [Sobre las capas tematicas](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas)
 * [Agregar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Agregar-capas-de-mapa)
 
 #### Planilla de seguimiento
