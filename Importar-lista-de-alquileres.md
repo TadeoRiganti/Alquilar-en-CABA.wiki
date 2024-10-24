@@ -10,7 +10,7 @@ Lorem ipsum.
 
 <br>
 
-<div align="center"><img alt="Completar descripcion alternativa" src="[#](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_1.png)"></div>
+<div align="center"><img alt="Completar descripcion alternativa" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_1.png"></div>
 
 <br>
 
@@ -20,7 +20,7 @@ Lorem ipsum.
 
 <br>
 
-<div align="center"><img alt="Completar descripcion alternativa" src="[#](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_2.png)"></div>
+<div align="center"><img alt="Completar descripcion alternativa" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_2.png"></div>
 
 <br>
 
@@ -30,7 +30,7 @@ Lorem ipsum.
 
 <br>
 
-<div align="center"><img alt="Completar descripcion alternativa" src="[#](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_3.png)"></div>
+<div align="center"><img alt="Completar descripcion alternativa" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_3.png"></div>
 
 <br>
 
@@ -40,7 +40,7 @@ Lorem ipsum.
 
 <br>
 
-<div align="center"><img alt="Completar descripcion alternativa" src="[#](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_4.png)"></div>
+<div align="center"><img alt="Completar descripcion alternativa" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_4.png"></div>
 
 <br>
 
@@ -50,6 +50,6 @@ Lorem ipsum.
 
 <br>
 
-<div align="center"><img alt="Completar descripcion alternativa" src="[#](https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_5.png)"></div>
+<div align="center"><img alt="Completar descripcion alternativa" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_5.png"></div>
 
 <br>
