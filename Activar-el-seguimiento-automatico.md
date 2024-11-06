@@ -4,6 +4,7 @@ Esta guia detalla los pasos necesarios para conectar y activar esta funcionalida
 
 Esta funcionalidad precisa formulas que extraen datos web ([Web scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)). Debido al [peligro](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping#riesgos-para-todas-las-partes) que puede entrañar hacer un **mal uso** de esta herramienta, el seguimiento automatico esta **desarticulado**. <br> <br>
 Para activar esta funcionalidad es **necesario conectar el modulo de extracción** con la planilla y viceversa.
+
 <br>
 
 ## Requerimientos
@@ -13,7 +14,26 @@ Para activar esta funcionalidad es **necesario conectar el modulo de extracción
 
 <br>
 
-##  Instrucciones
+##  Instrucciones para conectar el "Modulo de extracción"
 
+### Paso 1
 
+Copiar el enlace de la planilla de seguimiento.
 
+<br>
+
+<div align="center"><img alt="Vista general de la planilla. La barra de busqueda del navegador se encuentra resaltada. A su derecha se observa el menu contextual y la opción 'Copiar' se encuentra seleccionada." src="#"></div>
+
+<br>
+
+### Paso 2
+
+1. Abrir nuestra copia del "Modulo de extracción".
+2. Dirigirse a la pestaña `Configuracion`. <br> 
+3. Pegar el enlace 
+
+<br>
+
+<div align="center"><img alt="Vista general de la planilla. La barra de busqueda del navegador se encuentra resaltada. A su derecha se observa el menu contextual y la opción 'Copiar' se encuentra seleccionada." src="#"></div>
+
+<br>
