@@ -11,7 +11,7 @@ En esta guia aprenderas, paso a paso, como cargar y configurar este documento en
 ## Requisitos
 
 * **Mapa interactivo**: Si no lo tenés, podés conseguir una desde la guia "[Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)". 
-* **Lista de alquileres en formato `.CSV`. Si no tenés con que hacer la prueba, podés conseguir una lista a modo de ejemplo en la guia de "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)".
+* **Lista de alquileres en formato `.CSV`**. Si no tenés con que hacer la prueba, podés conseguir una lista a modo de ejemplo en la guia de "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)".
 
 <br>
 
