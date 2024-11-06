@@ -55,10 +55,11 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 ### Técnicas
 
-* [Configurar entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Guia-entorno-virtual)
-* [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
-* [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado))
 * No-Code - Conversion WKT-KML
+* [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML)
+* [Configurar un entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Configurar-un-entorno-virtual)
+* [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-CSV-a-KML-(Deprecado))
+
 
 ### Glosario
 
