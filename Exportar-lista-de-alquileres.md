@@ -11,4 +11,4 @@ En la capa "Lista de alquileres", seleccionamos la opción "Importar".
 
 <br>
 
-<div align="center"><img alt="Vista general de la interface del mapa. La opcion 'Importar' se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Importar_lista_1.png"></div>
+<div align="center"><img alt="Vista de la pestaña "Lista de alquileres". La pestaña se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/exportar_lista_1.png"></div>
