@@ -24,15 +24,15 @@ Uno de los grandes atractivos que tiene la planilla de carga es el **rellenado a
    * No gaste recursos de manera **redundante y/o innecesarios**. 
 * El peligro de la **frecuencia de actualizacion automatica**.
 
-<br><br>
+<br>
 
 Las funciones de web scrapping se actualizan por 2 razones:
 - **Al modificarse** cualquier celda que este vinculada 👍.
 - Cada 1 hora si el documento tiene una **conexion a internet activa** 👎. 
 
-La frecuencia de actualizacion seria la **causa más conflictiva** en tanto que, por cada hora que se deja abierto el documento, al actualizarse **volveria a hacer el llamado al sitio web**. <br> <br>
-No sucede nada con tener algunos enlaces, sin embargo, a medida se carguen mas enlaces en la planilla, el peligro aumenta. <br> <br>Por ejemplo, si se agregan  100 enlaces y cada formula hace 3 llamados, por cada hora que se deje el documento abierto, el servidor **recibiria 300 llamados a la vez**. Y eso puede ser identificado como un abuso al sistema.
-<br><br> Multiplicado por la cantidad de usuarios que utilicen la herramienta, un mal uso de esta herramienta podria poner en serios problemas al sitio web.
+La frecuencia de actualizacion seria la **causa más conflictiva** en tanto que, por cada hora que se deja abierto el documento, al actualizarse **volveria a hacer el llamado al sitio web**. <br> 
+No sucede nada con tener algunos enlaces, sin embargo, a medida se carguen mas enlaces en la planilla, el peligro aumenta. <br> Por ejemplo, si se agregan  100 enlaces y cada formula hace 3 llamados, por cada hora que se deje el documento abierto, el servidor **recibiria 300 llamados a la vez**. Y eso puede ser identificado como un abuso al sistema.
+<br> Multiplicado por la cantidad de usuarios que utilicen la herramienta, un mal uso de esta herramienta podria poner en serios problemas al sitio web.
 
 ## Solucion
 
