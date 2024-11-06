@@ -1,12 +1,13 @@
 Esta guia describe el proceso para importar la lista de alquileres que se exporta desde la planilla de seguimiento.
+Si no tenes un listado pero queres probar la funcionalidad, realiza primero la guia de "Exportar lista de alquileres" con este [archivo](https://docs.google.com/spreadsheets/d/194crviw7ExEvDjqt6_LwZPXqavWFrB3Gl2Ng6iHQW_o/edit?usp=sharing) a modo de ejemplo.
 
 ## Instrucciones
 
-Lorem ipsum
+Abrimos nuestra copia del mapa interactivo. Si no lo tenés, podés conseguir una desde la guia "[Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)".
 
 ### Paso 1
 
-Lorem ipsum.
+En la capa "Lista de alquileres", seleccionamos la opción "Importar".
 
 <br>
 
@@ -16,7 +17,7 @@ Lorem ipsum.
 
 ### Paso 2
 
-Lorem ipsum.
+Nos saldra una ventana de dialogo para subir el archivo. Arrastramos el archivo ".CSV" en la ventana, o bien hacemos click en "Examinar" y lo buscamos en nuestro sistema.
 
 <br>
 
@@ -26,7 +27,8 @@ Lorem ipsum.
 
 ### Paso 3
 
-Lorem ipsum.
+Inmediatamente nos aparecera un cuadro de dialogo para terminar de configurar la importación.
+Nos pide asignar una columna para la ubicación. En este caso, hay que marcar la casilla que se llama "direccion".
 
 <br>
 
@@ -36,7 +38,7 @@ Lorem ipsum.
 
 ### Paso 4
 
-Lorem ipsum.
+Luego nos pedira asignar una columna que funcionara como descripción. Seleccionamos la casilla con el nombre "descripcion".
 
 <br>
 
@@ -44,9 +46,9 @@ Lorem ipsum.
 
 <br>
 
-### Paso 5
+### Listo!
 
-Lorem ipsum.
+Ya se han cargado todos los alquileres en el mapa. Si haces click en cualquiera de los pines, saldra una ventana flotante con los datos principales del inmueble y un enlace a la publicación.
 
 <br>
 
