@@ -24,7 +24,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Módulo de extraccion de datos web
 
-* [Sobre el Modulo de carga automatica](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
+* [¿Porque el modulo automatico esta separado?](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F)
 * [Activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico)
 * [101: Extraccion de datos web](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)
 * [102: Buenas practicas del Web Scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping)
