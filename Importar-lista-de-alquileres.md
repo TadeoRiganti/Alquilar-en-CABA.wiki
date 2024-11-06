@@ -3,7 +3,8 @@ Esta guia describe el proceso para importar la lista de alquileres en el mapa in
 ## Descripción
 
 En la anterior guia "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)", hemos exportado la lista de alquileres de nuestra planilla en formato `.CSV`. 
-<br> En esta guia .
+<br> <br> 
+En esta guia aprenderas, paso a paso, como cargar y configurar este documento en el mapa interactivo.
 
 <br>
 
