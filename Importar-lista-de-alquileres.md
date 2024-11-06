@@ -17,8 +17,6 @@ En esta guia aprenderas, paso a paso, como cargar y configurar este documento en
 
 ## Instrucciones
 
-Abrimos nuestra copia del mapa interactivo. Si no lo tenés, podés conseguir una desde la guia "[Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)".
-
 ### Paso 1
 
 En la capa "Lista de alquileres", seleccionamos la opción `Importar`.
