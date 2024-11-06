@@ -8,7 +8,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Mapa interactivo
 
-* [Sobre el mapa interactivo](#)
+* Sobre el mapa interactivo
 * [Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)
 * [Sobre las capas tematicas](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-las-capas-tematicas)
 * [Importar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Importar-lista-de-alquileres)
@@ -19,7 +19,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 #### Planilla de seguimiento
 
 * [Sobre la planilla de seguimiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento)
-* [Obtener una copia de la planilla de seguimiento](#)
+* Obtener una copia de la planilla de seguimiento
 * [Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)
 
 #### Módulo de extraccion de datos web
@@ -34,13 +34,13 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 #### Comunidad
 
-* [Como aportar al proyecto](#)
-* [Normas de colaboración](#)
+* Como aportar al proyecto
+* Normas de colaboración
 
 #### Desarrollo
 
-* [Como usar la Base de Datos de la Ciudad](#)
-* [Procesar tablas de datos](#)
+* Como usar la Base de Datos de la Ciudad
+* Procesar tablas de datos
 * [Armar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Armar-capas-de-mapa)
 
 <br>
@@ -58,7 +58,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 * [Configurar entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Guia-entorno-virtual)
 * [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-Conversi%C3%B3n-CSV%E2%80%90KML)
 * [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML-(Deprecado))
-* [No-Code - Conversion WKT-KML](#)
+* No-Code - Conversion WKT-KML
 
 ### Glosario
 
