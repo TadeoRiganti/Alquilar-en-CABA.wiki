@@ -24,8 +24,11 @@ Uno de los grandes atractivos que tiene la planilla de carga es el **rellenado a
    * No gaste recursos de manera **redundante y/o innecesarios**. 
 * El peligro de la **frecuencia de actualizacion automatica**.
 
-<br>
+<br><br>
 
+Las funciones de web scrapping se actualizan por 2 razones:
+- **Al modificarse** cualquier celda que este vinculada 👍.
+- Cada 1 hora si el documento tiene una **conexion a internet activa** 👎. 
 
 La frecuencia de actualizacion seria la **causa más conflictiva** en tanto que, por cada hora que se deja abierto el documento, al actualizarse **volveria a hacer el llamado al sitio web**. <br> <br>
 No sucede nada con tener algunos enlaces, sin embargo, a medida se carguen mas enlaces en la planilla, el peligro aumenta. <br> <br>Por ejemplo, si se agregan  100 enlaces y cada formula hace 3 llamados, por cada hora que se deje el documento abierto, el servidor **recibiria 300 llamados a la vez**. Y eso puede ser identificado como un abuso al sistema.
@@ -42,7 +45,36 @@ Para responder a las consideraciones anteriormente mencionadas, basta con: <br>
 
 ### 1. Separar el documento: 
 
+La actualizacion automatica precisa tener *abierto* el documento. Si queremos evitar este comportamiento, es preciso **mantener cerrado** el documento.
+Por este motivo, se decidio implementar estas funciones en un documento aparte, que permaneceria cerrado **durante toda la experiencia de uso**. 
+De esta manera, la funcion se actualiza **solo si el usuario agrega o edita un enlace** en la planilla.
+
 Si bien separar el documento es un "deal-braker" para muchos usuarios, lamentablemente al dia de hoy no existe una manera para desactivar de manera nativa en la planilla de calculo de Google (Excel lo permite, pero no es de uso gratuito). <br> <br>
 
-Sin embargo, al analizar el funcionamiento de esta clase de formulas, fue posible desarrollar una solución:
+### 2. Limitar la capacidad de carga:
 
+Literalmente, se limito la cantidad a **100 filas** en la planilla de seguimiento. El usuario puede agregar más filas, pero tiene que controlar que todo funcione adecuadamente, dificultando que finalmente lo haga.
+
+### 3. Reducir la cantidad de llamados:
+
+La funcion XPATH normalmente permite utilizar un solo XPATH por llamado.
+```
+=XPATH(enlace_publicacion, "XPATH")
+```
+Sin embargo, aunque no esta documentado, es posible concatenar multiples XPATH en un solo llamado, utilizando el caracter `|`:
+```
+=XPATH(enlace_publicacion, "XPATH_1|XPATH_2|XPATH_3|etc")
+```
+
+De esta manera se redujo la cantidad de llamados a **2 por publicacion**:
+* Un llamado para recuperar **datos clave** (Titulo, Descripción, Direccion, Precios, Area cubierta).
+* Otro llamado para averiguar la **disponibilidad de la publicación**.
+
+Podria utilizarse un tercer llamado para recuperar datos secundarios pero decidi posponerlo para una segunda iteracion, más adelante cuando haga una investigacion de usuarios. <br>
+Por el momento los usuarios deberian completar esta informacion de manera manual.
+
+### 4. Controlar la frecuencia de actualizacion:
+
+Como las funcionalidades de extraccion estan desarrolladas en un documento aparte, que permanece cerrado, esta funcionalidad esta virtualmente desactivada. <br>
+Al estar cerrado no tiene una conexion activa a internet, por lo que solamente se actualiza si el usuario modifica el enlace de la publicacion.
+<br> Esto significa que, si el usuario no toca el enlace, el llamado se hace una sola vez por fila.
