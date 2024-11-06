@@ -26,7 +26,7 @@ Saldra una ventana flotante con 2 opciones. Seleccionamos la opcion `Estilo indi
 
 <br>
 
-<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso2.png"></div>
+<div align="center"><img alt="Vista general del mapa interactivo. La opción 'Estilos individuales esta resaltada'" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso2.png"></div>
 
 ### Paso 3
 
@@ -34,7 +34,7 @@ Saldra una segunda ventana con una lista de opciones. Seleccionamos la primera o
 
 <br>
 
-<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso3.png"></div>
+<div align="center"><img alt="Vista general del mapa interactivo. Menu de estilo abierto, la primera opción esta resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso3.png"></div>
 
 ### Paso 4
 
@@ -43,7 +43,7 @@ Si lo seleccionamos veremos que aparecera un botón con el icono de un `balde de
 
 <br>
 
-<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso4.png"></div>
+<div align="center"><img alt="Vista general del mapa interactivo. El icono de estilo esta resaltado" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso4.png"></div>
 
 ### Paso 5
 
@@ -54,7 +54,7 @@ Aparecera una ventana flotante con varias opciones:
 
 <br>
 
-<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso5.png"></div>
+<div align="center"><img alt="Vista general del mapa interactivo. El menú de estilo se encuentra abierto." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso5.png"></div>
 
 ### Listo!
 
