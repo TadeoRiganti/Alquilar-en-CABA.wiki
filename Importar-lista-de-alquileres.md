@@ -11,7 +11,7 @@ En esta guia aprenderas, paso a paso, como cargar y configurar este documento en
 ## Requisitos
 
 * **Mapa interactivo**: Si no lo tenés, podés conseguir una desde la guia "[Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)". 
-* Al menos un alquiler cargado en la capa `Lista de alquileres`. Si no tenés con que hacer la prueba, podés conseguir una lista a modo de ejemplo en la guia de "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)".
+* **Al menos un alquiler cargado en la capa `Lista de alquileres`**. Si no tenés con que hacer la prueba, podés conseguir una lista a modo de ejemplo en la guia de "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)".
 
 <br>
 
@@ -21,7 +21,7 @@ Abrimos nuestra copia del mapa interactivo. Si no lo tenés, podés conseguir un
 
 ### Paso 1
 
-En la capa "Lista de alquileres", seleccionamos la opción "Importar".
+En la capa "Lista de alquileres", seleccionamos la opción `Importar`.
 
 <br>
 
@@ -31,7 +31,7 @@ En la capa "Lista de alquileres", seleccionamos la opción "Importar".
 
 ### Paso 2
 
-Nos saldra una ventana de dialogo para subir el archivo. Arrastramos el archivo ".CSV" en la ventana, o bien hacemos click en "Examinar" y lo buscamos en nuestro sistema.
+Nos saldra una ventana de dialogo para subir el archivo. Arrastramos el archivo que hemos exportado en la guia anterior (un documento con extension `.CSV`) dentro de la ventana, o bien hacemos click en "Examinar" y lo buscamos con el explorador.
 
 <br>
 
@@ -42,7 +42,7 @@ Nos saldra una ventana de dialogo para subir el archivo. Arrastramos el archivo 
 ### Paso 3
 
 Inmediatamente nos aparecera un cuadro de dialogo para terminar de configurar la importación.
-Nos pide asignar una columna para la ubicación. En este caso, hay que marcar la casilla que se llama "direccion".
+Nos pide asignar una columna para la ubicación. En este caso, hay que marcar la casilla que se llama `direccion`.
 
 <br>
 
@@ -52,7 +52,7 @@ Nos pide asignar una columna para la ubicación. En este caso, hay que marcar la
 
 ### Paso 4
 
-Luego nos pedira asignar una columna que funcionara como descripción. Seleccionamos la casilla con el nombre "descripcion".
+Luego nos pedira asignar una columna que funcionara como descripción. Seleccionamos la casilla con el nombre `descripcion`.
 
 <br>
 
