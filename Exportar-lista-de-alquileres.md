@@ -5,12 +5,15 @@ Esta guia describe el proceso para exportar la lista de alquileres desde la plan
 Como hemos visto en la guia "[Metodos para agregar marcadores en el mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Metodos-para-agregar-marcadores-en-el-mapa)", el modo más eficiente para cargar una lista de marcadores en el mapa, es exportando una hoja de calculos en formato `.CSV`.
 <br> <br>
 En esta guía aprenderas a realizar este proceso con la [Lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento#lista-de-alquileres) de la planilla de seguimiento, que explota las mecanicas propias de la herramienta My Maps para crear una ventana pop-up personalizada con los datos más importantes del inmueble. 
+
 <br>
 
 ## Requisitos
 
-Para realizar esta guia precisas de al menos un alquiler cargado en tu planilla de seguimiento. 
+- Para realizar esta guia precisas de al menos un alquiler cargado en tu planilla de seguimiento. 
 Si no tenes nada listado todavia pero queres probar la funcionalidad, podés realizarlo con un [archivo de ejemplo](https://docs.google.com/spreadsheets/d/194crviw7ExEvDjqt6_LwZPXqavWFrB3Gl2Ng6iHQW_o/edit?usp=sharing) que se ha creado para desarrollar esta guia.
+
+<br>
 
 ## Instrucciones
 
