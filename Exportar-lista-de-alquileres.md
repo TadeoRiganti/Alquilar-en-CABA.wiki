@@ -7,8 +7,22 @@ Si no tenes nada listado todavia pero queres probar la funcionalidad, podés rea
 
 ### Paso 1
 
-En la capa "Lista de alquileres", seleccionamos la opción "Importar".
+Seleccionamos la pestaña "Lista de alquileres".
 
 <br>
 
 <div align="center"><img alt="Vista de la pestaña "Lista de alquileres". La pestaña se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/exportar_lista-paso1-min.png"></div>
+
+### Paso 2
+
+Vamos a descargar el contenido de la pestaña en formato ".CSV". Para ello hacemos click en el menu `Archivo`, luego vamos a la opción `Descargar` y seleccionamos la opcion `Valores separados por coma (.csv)`:
+
+<br>
+
+<div align="center"><img alt="Vista de la pestaña "Lista de alquileres". La pestaña se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/exportar_lista-paso1-min.png"></div>
+
+### Listo!
+
+Inmediatamente se descargara el archivo.
+Este documento es compatible con My Maps de Google, de manera que podremos utilizarlo para importar la lista dentro del mapa.
+Si quieres aprender a hacerlo, podés continuar con la guia "[Importar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Importar-lista-de-alquileres)".
