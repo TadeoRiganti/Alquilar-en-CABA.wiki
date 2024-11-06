@@ -19,3 +19,35 @@ Vamos a la capa de mapa dpnde hayamos cargado nuestra lista y, debajo del titulo
 <br>
 
 <div align="center"><img alt="Vista general del mapa interactivo. La opcion 'Estilos individuales' esta resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso1.png"></div>
+
+### Paso 2
+
+...
+
+<br>
+
+<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso2.png"></div>
+
+### Paso 3
+
+...
+
+<br>
+
+<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso3.png"></div>
+
+### Paso 4
+
+...
+
+<br>
+
+<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso4.png"></div>
+
+### Paso 5
+
+...
+
+<br>
+
+<div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso5.png"></div>
