@@ -19,7 +19,7 @@ Vamos a descargar el contenido de la pestaña en formato ".CSV". Para ello hacem
 
 <br>
 
-<div align="center"><img alt="Vista de la pestaña "Lista de alquileres". La pestaña se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/exportar_lista-paso1-min.png"></div>
+<div align="center"><img alt="Vista de la pestaña "Lista de alquileres". La pestaña se encuentra resaltada." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/exportar_lista-paso2-min.png"></div>
 
 ### Listo!
 
