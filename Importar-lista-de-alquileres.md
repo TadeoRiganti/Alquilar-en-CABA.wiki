@@ -1,5 +1,18 @@
-Esta guia describe el proceso para importar la lista de alquileres que se exporta desde la planilla de seguimiento.
-Si no tenes un listado pero queres probar la funcionalidad, realiza primero la guia de "Exportar lista de alquileres" con este [archivo](https://docs.google.com/spreadsheets/d/194crviw7ExEvDjqt6_LwZPXqavWFrB3Gl2Ng6iHQW_o/edit?usp=sharing) a modo de ejemplo.
+Esta guia describe el proceso para importar la lista de alquileres en el mapa interactivo.
+
+## Descripción
+
+En la anterior guia "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)", hemos exportado la lista de alquileres de nuestra planilla en formato `.CSV`. 
+<br> En esta guia .
+
+<br>
+
+## Requisitos
+
+* **Mapa interactivo**: Si no lo tenés, podés conseguir una desde la guia "[Obtener una copia del mapa interactivo](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Obtener-una-copia-de-Alquilar-en-CABA)". 
+* Al menos un alquiler cargado en la capa `Lista de alquileres`. Si no tenés con que hacer la prueba, podés conseguir una lista a modo de ejemplo en la guia de "[Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)".
+
+<br>
 
 ## Instrucciones
 
