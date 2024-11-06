@@ -22,7 +22,7 @@ Vamos a la capa de mapa dpnde hayamos cargado nuestra lista y, debajo del titulo
 
 ### Paso 2
 
-...
+Saldra una ventana flotante con 2 opciones. Seleccionamos la opcion `Estilo individual`.
 
 <br>
 
@@ -30,7 +30,7 @@ Vamos a la capa de mapa dpnde hayamos cargado nuestra lista y, debajo del titulo
 
 ### Paso 3
 
-...
+Saldra una segunda ventana con una lista de opciones. Seleccionamos la primera opcion que dice `Estilo uniforme`.
 
 <br>
 
@@ -38,7 +38,8 @@ Vamos a la capa de mapa dpnde hayamos cargado nuestra lista y, debajo del titulo
 
 ### Paso 4
 
-...
+Se puede notar que se han agrupado todos los alquileres en un solo item llamado `Todos los elementos`. <br>
+Si lo seleccionamos veremos que aparecera un botón con el icono de un `balde de pintura`. Hacemos click en el botón.
 
 <br>
 
@@ -46,8 +47,18 @@ Vamos a la capa de mapa dpnde hayamos cargado nuestra lista y, debajo del titulo
 
 ### Paso 5
 
-...
+Aparecera una ventana flotante con varias opciones:
+- La primera opción permite darle un nombre al conjunto. Por ahora lo dejaremos asi, pero vos podrias darle el nombre que prefieras.
+- Luego hay una paleta de colores con los que se puede pintar el marcador. Recomiendo seleccionar el color `Negro`, porque es mas fácil de reconocer.
+- Por ultimo, podemos asignarle un icono. En este caso utilizaremos uno del menu `Iconos populares`, pero puedes encontrar muchos más haciendo click en el botón `Más iconos`.
 
 <br>
 
 <div align="center"><img alt="Vista general del mapa interactivo..." src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/cambiar_estilo_marcador-paso5.png"></div>
+
+### Listo!
+
+Este es el procedimiento más sencillo. Pero como has visto en el paso 3, hay muchas maneras de visualizar los datos. <br>
+Si te interesa, podés ver como estan utilizados en las otras capas de mapa, o bien experimenta a tu gusto.
+
+Con esta guia termina el tutorial introductorio. <br> Puedes seguir leyendo mas guias en la [pagina de inicio de la wiki](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki).
