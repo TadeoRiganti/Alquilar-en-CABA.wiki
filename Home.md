@@ -20,7 +20,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 * [Sobre la planilla de seguimiento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Sobre-la-Planilla-de-seguimiento)
 * [Obtener una copia de la planilla de seguimiento](#)
-* [Exportar lista de alquileres](#)
+* [Exportar lista de alquileres](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Exportar-lista-de-alquileres)
 
 #### Módulo de extraccion de datos web
 
