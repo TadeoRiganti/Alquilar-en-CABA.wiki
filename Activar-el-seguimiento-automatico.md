@@ -37,3 +37,11 @@ Copiar el enlace de la planilla de seguimiento.
 <div align="center"><img alt="Vista general de la planilla. La barra de busqueda del navegador se encuentra resaltada. A su derecha se observa el menu contextual y la opción 'Copiar' se encuentra seleccionada." src="#"></div>
 
 <br>
+
+##  Instrucciones para conectar la "Planilla de seguimiento"
+
+...
+
+## Instrucciones para Activar el seguimiento automatico
+
+...
