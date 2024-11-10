@@ -1,5 +1,15 @@
 Esta guia detalla los pasos necesarios para conectar y activar esta funcionalidad.
 
+## Tabla de contenidos
+
+1. Descripción
+2. Requisitos
+3. Instrucciones para conectar el "Modulo de extraccion"
+4. Instrucciones para conectar la "Planilla de seguimiento"
+5. Instrucciones para activar el seguimiento automatico
+
+<hr>
+
 ## Descripción
 
 Esta funcionalidad precisa formulas que extraen datos web ([Web scrapping](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/101:-Extracci%C3%B3n-de-datos-web)). Debido al [peligro](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/102:-Buenas-Pr%C3%A1cticas-del-Web-Scrapping#riesgos-para-todas-las-partes) que puede entrañar hacer un **mal uso** de esta herramienta, el seguimiento automatico esta **desarticulado**. <br> <br>
