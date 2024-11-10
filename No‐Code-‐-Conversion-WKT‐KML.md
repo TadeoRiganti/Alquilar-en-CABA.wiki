@@ -2,13 +2,13 @@ En esta pagina encontrarás información sobre esta herramienta; para que sirve,
 
 ## Tabla de contenidos
 
-1. Descripción
-2. Requisitos
-3. Instrucciones
-   - Conectar tabla de datos
-   - Configurar capa de mapa
-   - Exportar capa de mapa
-4. Tips
+1. [Descripción](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#descripci%C3%B3n)
+2. [Requisitos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#requisitos)
+3. [Instrucciones](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#instrucciones)
+   - [Conectar tabla de datos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#conectar-tabla-de-datos)
+   - [Configurar capa de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#configurar-capa-de-mapa)
+   - [Exportar capa de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#exportar-capa-de-mapa)
+4. [Tips](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML#tips)
 
 <hr>
 
