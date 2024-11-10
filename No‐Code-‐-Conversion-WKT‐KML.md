@@ -15,4 +15,25 @@ Es una herramienta de conversión desarrollada en una planilla de calculos (Goog
 
 ## Instrucciones
 
-Proximamente!
+### Conectar tabla de datos
+
+...
+
+<br>
+
+### Configurar capa de mapa
+
+...
+
+<br>
+
+### Exportar capa de mapa
+
+...
+
+<br>
+
+
+## Tips
+
+Si no sabes como importar la capa de mapa en el mapa interactivo, podés seguir la guia ["..."](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Importar-lista-de-alquileres) o  bien [Metodos para agregar capas de mapa](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Metodos-para-agregar-capas-de-mapa#importar-archivos-kml).
