@@ -55,7 +55,7 @@ Bienvenides! Aca van a encontrar documentación tecnica como guias de uso.
 
 ### Técnicas
 
-* No-Code - Conversion WKT-KML
+* [No-Code - Conversion WKT-KML](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/No%E2%80%90Code-%E2%80%90-Conversion-WKT%E2%80%90KML)
 * [QGIS - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/QGIS-%E2%80%90-CSV-a-KML)
 * [Configurar un entorno virtual](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Configurar-un-entorno-virtual)
 * [Python Script - Conversión CSV-KML (Deprecado)](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Python-Script-%E2%80%90-CSV-a-KML-(Deprecado))
