@@ -1,8 +1,24 @@
-Introducción a la herramienta y mini guia para aprender a usarla.
+En esta pagina encontrarás información sobre esta herramienta; para que sirve, como se relaciona con el mapa interactivo y una breve introducción a sus partes.
+
+## Tabla de contenidos
+
+1. Descripción
+2. Requisitos
+3. Instrucciones
+   - Conectar tabla de datos
+   - Configurar capa de mapa
+   - Exportar capa de mapa
+4. Tips
+
+<hr>
 
 ## Descripción
 
 Es una herramienta de conversión desarrollada en una planilla de calculos (Google), que permite convertir geometrias WKT a un formato mas simple que utiliza el formato KML.
+
+<br>
+
+<div align="center"><img width="720px" alt="Ilustracion mostrando la conexion entre una tabla de datos y el resultado final" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/Wiki/Guides/Coversor_CSV-KML-Display.png"></div>
 
 <br>
 
