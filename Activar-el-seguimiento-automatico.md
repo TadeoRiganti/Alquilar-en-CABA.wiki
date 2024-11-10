@@ -17,6 +17,10 @@ Para activar esta funcionalidad es **necesario conectar el modulo de extracción
 
 <br>
 
+<div align="center"><img alt="Previsualizacion animada del comportamiento del seguimiento automatico" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif"></div>
+
+<br>
+
 ## Requerimientos
 
 * Tener una copia de la [planilla de seguimiento](https://docs.google.com/spreadsheets/d/1n8KmH8Q9s2Fp96RFHQW84AAExconjnvSWJ40BhUe-6I/copy).
