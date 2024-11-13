@@ -1,3 +1,17 @@
+## Tabla de contenidos
+
+1. Descripción
+   1. Sobre el seguimiento en tiempo real
+1. Problema
+   1. Consideraciones
+1. Solución
+   1. Separar el documento
+   1. Limitar la capacidad de carga
+   1. Reducir la cantidad de llamados al servidor
+   1. Controlar la frecuencia de actualización
+
+<hr>
+
 ## Descripción
 
 La planilla de seguimiento esta pensada para, como su nombre indica, realizar un seguimiento de los alquileres que se relevan durante una busqueda de inmuebles.
@@ -6,7 +20,7 @@ Esta tarea suele consumir mucho tiempo, debido a que el usuario vigilar de maner
 
 <br>
 
-### Seguimiento en tiempo real
+### Sobre el seguimiento en tiempo real
 
 En la planilla de calculo de Google existen varias funcionalidades que permiten hacer esta tarea por nosotros, permitiendo no solo averiguar la disponibilidad sino ademas cargar los datos esenciales de cada publicación a nuestra planilla, como se puede ver a continuación:
 
