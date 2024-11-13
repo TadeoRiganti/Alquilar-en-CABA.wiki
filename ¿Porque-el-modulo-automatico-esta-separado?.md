@@ -1,14 +1,14 @@
 ## Tabla de contenidos
 
-1. Descripción
-   1. Sobre el seguimiento en tiempo real
-1. Problema
-   1. Consideraciones
-1. Solución
-   1. Separar el documento
-   1. Limitar la capacidad de carga
-   1. Reducir la cantidad de llamados al servidor
-   1. Controlar la frecuencia de actualización
+1. [Descripción](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#descripci%C3%B3n)
+   1. [Sobre el seguimiento en tiempo real](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#sobre-el-seguimiento-en-tiempo-real)
+1. [Problema](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#problema)
+   1. [Consideraciones](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#consideraciones)
+1. [Solución](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#solucion)
+   1. [Separar el documento](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#1-separar-el-documento)
+   1. [Limitar la capacidad de carga](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#2-limitar-la-capacidad-de-carga)
+   1. [Reducir la cantidad de llamados al servidor](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#3-reducir-la-cantidad-de-llamados)
+   1. [Controlar la frecuencia de actualización](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/%C2%BFPorque-el-modulo-automatico-esta-separado%3F#4-controlar-la-frecuencia-de-actualizacion)
 
 <hr>
 
