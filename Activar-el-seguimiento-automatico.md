@@ -2,11 +2,11 @@ Esta guia detalla los pasos necesarios para conectar y activar esta funcionalida
 
 ## Tabla de contenidos
 
-1. Descripción
-2. Requisitos
-3. Instrucciones para conectar el "Modulo de extraccion"
-4. Instrucciones para conectar la "Planilla de seguimiento"
-5. Instrucciones para activar el seguimiento automatico
+1. [Descripción](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico#descripci%C3%B3n)
+2. [Requisitos](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico#requerimientos)
+3. [Instrucciones para conectar el "Modulo de extraccion"](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico#instrucciones-para-conectar-el-modulo-de-extracci%C3%B3n)
+4. [Instrucciones para conectar la "Planilla de seguimiento"](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico#instrucciones-para-conectar-la-planilla-de-seguimiento)
+5. [Instrucciones para activar el seguimiento automatico](https://github.com/TadeoRiganti/Alquilar-en-CABA/wiki/Activar-el-seguimiento-automatico#instrucciones-para-activar-el-seguimiento-automatico)
 
 <hr>
 
