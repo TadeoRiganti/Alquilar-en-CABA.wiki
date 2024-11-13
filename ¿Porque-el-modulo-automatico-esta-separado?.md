@@ -4,17 +4,22 @@ La planilla de seguimiento esta pensada para, como su nombre indica, realizar un
 
 Esta tarea suele consumir mucho tiempo, debido a que el usuario vigilar de manera periodica el estado de los alquileres relevados, para evitar tener en consideración a una publicación que haya finalizado. 
 
+<br>
+
 ### Seguimiento en tiempo real
 
 En la planilla de calculo de Google existen varias funcionalidades que permiten hacer esta tarea por nosotros, permitiendo no solo averiguar la disponibilidad sino ademas cargar los datos esenciales de cada publicación a nuestra planilla, como se puede ver a continuación:
 
 <div align="center"><img src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif"></div>
 
+<br>
 
 ## Problema
 Uno de los grandes atractivos que tiene la planilla de carga es el **rellenado automatico**.
 <br> <br> Y me encantaria que este implementado en el mismo documento.. pero para ofrecer esta funcionalidad es necesario utilizar funciones de **extraccion de datos**. 
 <br> <br>  Muchos sitios **no permiten este tipo de acciones**, por lo que su uso indebido puede acarrear **consecuencias negativas sobre el usuario**, quien sin saberlo puede ser **banneado permanente** hasta enfrentar **acciones legales** por parte de la empresa del sitio.
+
+<br>
 
 ### Consideraciones
 
@@ -34,6 +39,8 @@ La frecuencia de actualizacion seria la **causa más conflictiva** en tanto que,
 No sucede nada con tener algunos enlaces, sin embargo, a medida se carguen mas enlaces en la planilla, el peligro aumenta. <br> Por ejemplo, si se agregan  100 enlaces y cada formula hace 3 llamados, por cada hora que se deje el documento abierto, el servidor **recibiria 300 llamados a la vez**. Y eso puede ser identificado como un abuso al sistema.
 <br> Multiplicado por la cantidad de usuarios que utilicen la herramienta, un mal uso de esta herramienta podria poner en serios problemas al sitio web.
 
+<br>
+
 ## Solucion
 
 Para responder a las consideraciones anteriormente mencionadas, basta con: <br>
@@ -41,7 +48,6 @@ Para responder a las consideraciones anteriormente mencionadas, basta con: <br>
 1. **Limitar la capacidad de carga** de la planilla (el numero maximo de filas).
 1. **Reducir la cantidad de "llamados"** que hagan estas funciones (usar multiples queries por funcion).
 1. Controlar la **frecuencia de actualizacion**.
-
 
 ### 1. Separar el documento: 
 
