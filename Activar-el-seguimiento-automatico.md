@@ -17,7 +17,7 @@ Para activar esta funcionalidad es **necesario conectar el modulo de extracción
 
 <br>
 
-<div align="center"><img alt="Previsualizacion animada del comportamiento del seguimiento automatico" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/main/kit-de-prensa/Cliparts/gif-carga-automatica.gif"></div>
+<div align="center"><img alt="Previsualizacion animada del comportamiento del seguimiento automatico" src="https://github.com/TadeoRiganti/Alquilar-en-CABA/blob/d84b388e37a1b81e078fbce700d750763e32c47d/kit-de-prensa/Cliparts/gif-carga-automatica.gif"></div>
 
 <br>
 
